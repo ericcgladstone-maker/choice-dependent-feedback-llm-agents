@@ -1,0 +1,3 @@
+After round {t}.
+
+What does the announcement before round {ANN_ROUND} imply about whom you should consult? Reply with JSON only: {"implication": "at most 40 words"}.

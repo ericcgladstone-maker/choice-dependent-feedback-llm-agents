@@ -1,0 +1,30 @@
+{
+ "model": "claude-haiku-5-5",
+ "seed": 1004,
+ "cells": [
+  "W1",
+  "W2",
+  "W4",
+  "W5"
+ ],
+ "duplicate": "W4",
+ "worlds": {
+  "W4": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/claude-haiku-5-5/block-s1004/W4-s1004-llm-0272b06b2d",
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/claude-haiku-5-5/block-s1004/W4-s1004-llm-c05224f056-r1"
+  ],
+  "W5": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/claude-haiku-5-5/block-s1004/W5-s1004-llm-496a6e9ceb"
+  ],
+  "W1": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/claude-haiku-5-5/block-s1004/W1-s1004-llm-b5b86937b6"
+  ],
+  "W2": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/claude-haiku-5-5/block-s1004/W2-s1004-llm-c0431adf08"
+  ]
+ },
+ "spent": 0.4828,
+ "ledger_committed_after": 3.3805,
+ "minutes": 13.5,
+ "date": "2026-12-04 23:12"
+}

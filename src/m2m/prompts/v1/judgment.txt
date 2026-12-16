@@ -1,0 +1,9 @@
+Round {t}.
+
+Check record, one symbol per round: 1 checked and right, 0 checked and wrong, . not checked.
+{LEDGER}
+
+Your reading this round: {X}.
+Readings from the analysts you consulted: {READINGS}.
+
+Give your final judgment of this round's state. Reply with JSON only: {{ASSESS}"judgment": "A" or "B", "p_A": your probability that the state is A}.

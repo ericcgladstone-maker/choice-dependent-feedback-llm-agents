@@ -1,0 +1,1171 @@
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000021-llm-085f013de3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1-s5000021-llm-68e343da35: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=45/288)
+
+World W1n-s5000021-llm-378287a276: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=40/288)
+
+World W2-s5000021-llm-8a7b65bfb5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=6/288)
+
+World W2-s5000021-llm-bcc7fa7595: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=91/288)
+
+World W4-s5000021-llm-3db97726dc: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=21/288)
+
+World W4-s5000021-llm-aaf4d08fee: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=61/288)
+
+World W4n-s5000021-llm-a6c5c5c63f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=48/288)
+
+World W5-s5000021-llm-02e95c659a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=130/288)
+
+World W5-s5000021-llm-4bd75011bb: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=22/288)
+
+World WA1-s5000021-llm-b0671a6511: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=62/288)
+
+World WA4-s5000021-llm-74b2cba6a1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=40/288)
+
+World WI1-s5000021-llm-6ab399852b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=58/288)
+
+World WI4-s5000021-llm-de7944c8a0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=54/288)
+
+World WP4S-s5000021-llm-efa2a125cd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World prefix-A-s5000021-28507716cf: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+World prefix-A-s5000021-2a537aec8f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=20/144)
+
+World prefix-A-s5000021-6d04555262: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000021-70bee754af: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000021-b6fc76cbac: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=11/144)
+
+World prefix-A-s5000021-e2aa31e899: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000021-1a00da28cd: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000021-73b8909679: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000021-73ee043d95: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000021-9385cee054: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000021-bbd2f62597: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000022-llm-5176e8995e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World W1-s5000022-llm-bab9684035: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W1n-s5000022-llm-c5c4af8752: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=33/288)
+
+World W2-s5000022-llm-e61fa98eb4: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=16/288)
+
+World W2-s5000022-llm-facd6c6614: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=98/288)
+
+World W4-s5000022-llm-3f4021da5f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World W4-s5000022-llm-6edf931022: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W4n-s5000022-llm-d7629a924b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W5-s5000022-llm-405cd3cd8f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=119/288)
+
+World W5-s5000022-llm-557cd503b0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World WA1-s5000022-llm-7a797ae253: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=17/288)
+
+World WA4-s5000022-llm-ff36e40a2c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World WI1-s5000022-llm-1073d11463: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=49/288)
+
+World WI4-s5000022-llm-9af8dc21e8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=54/288)
+
+World WP4S-s5000022-llm-99abfe152a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World prefix-A-s5000022-16657a3ef7: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000022-2035c6506d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000022-c08ef35c07: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=5/144)
+
+World prefix-A-s5000022-d20240cc74: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=22/144)
+
+World prefix-A-s5000022-e0bae505d5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000022-f278bf6850: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000022-0270af4456: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=5/144)
+
+World prefix-P-s5000022-5acdbc3d3a: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000022-78c74c1efc: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000022-dbaa92c413: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000022-e056b74cf1: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000023-llm-a18f3c5627: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=6/288)
+
+World W1-s5000023-llm-dbd101ed1c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=27/288)
+
+World W1n-s5000023-llm-8593a6d5c1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=36/288)
+
+World W2-s5000023-llm-7f755d6c53: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=105/288)
+
+World W2-s5000023-llm-938963f998: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=16/288)
+
+World W4-s5000023-llm-66b8efcfd1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=39/288)
+
+World W4-s5000023-llm-7a3c26eb88: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=10/288)
+
+World W4n-s5000023-llm-cd2ce25bb7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=52/288)
+
+World W5-s5000023-llm-1f0808b62a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=18/288)
+
+World W5-s5000023-llm-4063a22748: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=104/288)
+
+World WA1-s5000023-llm-0cd2952d2a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=26/288)
+
+World WA4-s5000023-llm-4a3d6fb3ab: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=56/288)
+
+World WI1-s5000023-llm-f465a59e32: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World WI4-s5000023-llm-d4658b3f58: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World WP4S-s5000023-llm-5d4b0007cc: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=18/288)
+
+World prefix-A-s5000023-087b1a282f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000023-4b0aa32e45: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000023-67f141d37f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000023-732d5b3b75: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000023-865a476b53: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=10/144)
+
+World prefix-A-s5000023-d5a366e1ae: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000023-0310fdf679: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000023-0a0ff21714: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000023-8936c79f65: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=5/144)
+
+World prefix-P-s5000023-ca0022adda: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=3/144)
+
+World prefix-P-s5000023-d4532b4385: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000024-llm-ab022fe872: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=13/288)
+
+World W1-s5000024-llm-bc9572a782: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World W1n-s5000024-llm-562084e7fe: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=54/288)
+
+World W2-s5000024-llm-55150770c3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=86/288)
+
+World W2-s5000024-llm-6808a983f7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=20/288)
+
+World W4-s5000024-llm-66d8ace6c9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=51/288)
+
+World W4-s5000024-llm-6f30b79268: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=18/288)
+
+World W4n-s5000024-llm-183aebf4bf: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W5-s5000024-llm-1a1df6f85d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=123/288)
+
+World W5-s5000024-llm-dc2b1d48da: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World WA1-s5000024-llm-d13dcaccde: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=73/288)
+
+World WA4-s5000024-llm-d050d1e108: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=63/288)
+
+World WI1-s5000024-llm-6bb457923d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World WI4-s5000024-llm-55b8b8d1ec: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=33/288)
+
+World WP4S-s5000024-llm-635911d437: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=45/288)
+
+World prefix-A-s5000024-1e6c2033b2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=18/144)
+
+World prefix-A-s5000024-49c9a482f4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000024-a05c2ee3d8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000024-ec5d9eca9b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000024-f2eea66129: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000024-fb4864a049: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000024-2354dac3e8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000024-442bd65d78: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=9/144)
+
+World prefix-P-s5000024-7408eb32c4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=8/144)
+
+World prefix-P-s5000024-778f218e5b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000024-f08c5a5efd: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000025-llm-0d9de74db7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World W1-s5000025-llm-a2c8c2bc3c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=8/288)
+
+World W1n-s5000025-llm-0d7a21791a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World W2-s5000025-llm-519e4a4a93: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=84/288)
+
+World W2-s5000025-llm-5dc9d48def: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=25/288)
+
+World W4-s5000025-llm-729cebff09: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W4-s5000025-llm-c99f8ace21: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W4n-s5000025-llm-02ddfccc42: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World W5-s5000025-llm-8ef7dbc986: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=93/288)
+
+World W5-s5000025-llm-b21810b36d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=9/288)
+
+World WA1-s5000025-llm-298e4a3ebf: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=13/288)
+
+World WA4-s5000025-llm-21a6c3e810: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=53/288)
+
+World WI1-s5000025-llm-1cb896e1a1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=29/288)
+
+World WI4-s5000025-llm-af4c7dbf72: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=43/288)
+
+World WP4S-s5000025-llm-8ab68f89aa: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=53/288)
+
+World prefix-A-s5000025-13ade5807e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000025-2de52b5bd1: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000025-49fe05b0b7: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000025-533752f26a: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000025-97ca9af6d1: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000025-eaa12b3607: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000025-407d9d78f7: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000025-7a59f05a59: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=7/144)
+
+World prefix-P-s5000025-9a36f4c035: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000025-edd42c56dd: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000025-ee6741b353: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000026-llm-7b42a3e677: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=55/288)
+
+World W1-s5000026-llm-96664a7fb9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=10/288)
+
+World W1n-s5000026-llm-7994db32e9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World W2-s5000026-llm-7b011edcd5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=17/288)
+
+World W2-s5000026-llm-d3dffc6122: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=114/288)
+
+World W4-s5000026-llm-54bd041c95: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=27/288)
+
+World W4-s5000026-llm-f375fa320f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W4n-s5000026-llm-061093f1a8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World W5-s5000026-llm-2c82a3c18f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=97/288)
+
+World W5-s5000026-llm-998861fdc1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World WA1-s5000026-llm-3609cfc168: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World WA4-s5000026-llm-a896a8e70e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=43/288)
+
+World WI1-s5000026-llm-e786c51a55: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=53/288)
+
+World WI4-s5000026-llm-8fa8b36c84: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World WP4S-s5000026-llm-c0dbd62359: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World prefix-A-s5000026-6074e95254: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+World prefix-A-s5000026-7107e8ec8c: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000026-8563465c3e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-A-s5000026-9b9f08f1d0: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000026-c81f87d45f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000026-e86b0ab099: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000026-15319b31ad: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000026-2aeb0e84f3: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000026-6b1b03fb56: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=11/144)
+
+World prefix-P-s5000026-c57c695c50: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=10/144)
+
+World prefix-P-s5000026-c62a5d7941: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000027-llm-531cf5b637: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=12/288)
+
+World W1-s5000027-llm-66b208f676: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W1n-s5000027-llm-1992f797ac: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=28/288)
+
+World W2-s5000027-llm-9d7c260acb: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=19/288)
+
+World W2-s5000027-llm-a2a5ae0856: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=103/288)
+
+World W4-s5000027-llm-7a380fcfe2: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=36/288)
+
+World W4-s5000027-llm-7f28b86b01: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W4n-s5000027-llm-909eb84ea3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=31/288)
+
+World W5-s5000027-llm-33cfcf2320: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W5-s5000027-llm-6557d2d084: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=105/288)
+
+World WA1-s5000027-llm-bb525ff5a1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World WA4-s5000027-llm-3b75120f3f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=67/288)
+
+World WI1-s5000027-llm-ad38f688de: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World WI4-s5000027-llm-a88316af6b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=41/288)
+
+World WP4S-s5000027-llm-f0d7f07151: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=49/288)
+
+World prefix-A-s5000027-119b749bf2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000027-751fb75d06: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000027-c571884a31: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=4/144)
+
+World prefix-A-s5000027-cb4782e044: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000027-cea7e7781d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000027-da72ccc158: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000027-3af3f5639c: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000027-548a3f6704: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000027-8966e6d056: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000027-bda6975892: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000027-f3cc8d5d3b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=6/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000028-llm-4d992a3ab5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W1-s5000028-llm-5c8edcbdb1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=50/288)
+
+World W1n-s5000028-llm-f95e48d198: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W2-s5000028-llm-abb2285ed6: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=14/288)
+
+World W2-s5000028-llm-b108a5d685: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=90/288)
+
+World W4-s5000028-llm-7947438819: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000028-llm-a520281ce1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World W4n-s5000028-llm-ae758ac6d1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=31/288)
+
+World W5-s5000028-llm-7c64821086: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=23/288)
+
+World W5-s5000028-llm-c5ae5e213d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=99/288)
+
+World WA1-s5000028-llm-9d907946c5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World WA4-s5000028-llm-782531371e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World WI1-s5000028-llm-1a8bdb4310: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World WI4-s5000028-llm-1057e2682e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World WP4S-s5000028-llm-d6d09d1997: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=53/288)
+
+World prefix-A-s5000028-01cf4c789b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000028-04c6e9cd59: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000028-4d3eb63ae0: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000028-5f157ffb93: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=4/144)
+
+World prefix-A-s5000028-ac820844b2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000028-b774f77d29: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000028-09f3b09bf4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000028-319ba7dedd: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000028-33834f9653: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000028-78c4f059a4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000028-911fd5ca35: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000029-llm-14d406d14e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W1-s5000029-llm-c2b01d9ccd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1n-s5000029-llm-88a01a2a27: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W2-s5000029-llm-213715d5b3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=97/288)
+
+World W2-s5000029-llm-c26c566fc1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W4-s5000029-llm-046a81bb87: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=25/288)
+
+World W4-s5000029-llm-8af27771c1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=9/288)
+
+World W4n-s5000029-llm-ab441ed517: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=29/288)
+
+World W5-s5000029-llm-43533c8a2f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=28/288)
+
+World W5-s5000029-llm-c203761467: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=96/288)
+
+World WA1-s5000029-llm-6e094c8ec0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=48/288)
+
+World WA4-s5000029-llm-715144283a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World WI1-s5000029-llm-1e25fbc04f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World WI4-s5000029-llm-b1dbf7d202: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World WP4S-s5000029-llm-784bb99e5b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=40/288)
+
+World prefix-A-s5000029-104c88c104: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000029-1af7a602c5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000029-4a876e2632: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000029-80e987504f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000029-85fa695986: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=9/144)
+
+World prefix-A-s5000029-d0690967fe: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000029-27d03ecf9e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000029-477e278993: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000029-91b6f46df2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000029-b1c8345324: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000029-b4b7b2a408: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (26 world(s) inspected) ===
+
+World W1-s5000030-llm-6c6d6c99e2: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World W1-s5000030-llm-eea47c9f9c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W1n-s5000030-llm-fb420fc97e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=36/288)
+
+World W2-s5000030-llm-96dfe23c4f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=80/288)
+
+World W2-s5000030-llm-f15c029ec5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=9/288)
+
+World W4-s5000030-llm-9d9adcc467: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W4-s5000030-llm-f60415e1f9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W4n-s5000030-llm-b0c008b4df: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=52/288)
+
+World W5-s5000030-llm-2db39d777f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World W5-s5000030-llm-cd860198d8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=84/288)
+
+World WA1-s5000030-llm-5514bebc01: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=54/288)
+
+World WA4-s5000030-llm-b0155a2bbd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=50/288)
+
+World WI1-s5000030-llm-d6667350aa: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=25/288)
+
+World WI4-s5000030-llm-4bbe7c19e4: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=54/288)
+
+World WP4S-s5000030-llm-5438e940f4: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World prefix-A-s5000030-1a76ce7a5d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000030-89d59e21ae: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000030-9c7ae4f8ba: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000030-a4e5e8b098: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000030-ae15fc824b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000030-c750ac5779: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000030-237a2085be: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000030-38004b3d6b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000030-4823a5a5c4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000030-4df36ab35e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000030-a630470a16: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=26, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000031-llm-00908e3bfc: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1-s5000031-llm-a7efc42a08: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W2-s5000031-llm-b2327998ef: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=86/288)
+
+World W2-s5000031-llm-c58cc3b0b0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=2/288)
+
+World W4-s5000031-llm-2816411301: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W4-s5000031-llm-e29cf6fc0c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=40/288)
+
+World W5-s5000031-llm-17ee504033: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=84/288)
+
+World W5-s5000031-llm-4093429572: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=23/288)
+
+World prefix-A-s5000031-730f0bde8b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-A-s5000031-8792847922: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000031-30f89e7b85: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000031-7bdad09586: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000032-llm-682ed4aa83: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=40/288)
+
+World W1-s5000032-llm-9b0845b3c8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000032-llm-14c9820c2e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=13/288)
+
+World W2-s5000032-llm-b8c6d2d80e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=111/288)
+
+World W4-s5000032-llm-4287c6ded2: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=31/288)
+
+World W4-s5000032-llm-f2d057e3c7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W5-s5000032-llm-0c28c793e9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=90/288)
+
+World W5-s5000032-llm-d8566a3d35: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World prefix-A-s5000032-58e495daca: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000032-6a57fb2a64: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000032-52bcf01e08: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000032-8f10a3d360: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000033-llm-6eb20453b8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W1-s5000033-llm-ece91d87e5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=43/288)
+
+World W2-s5000033-llm-3e8722500a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=87/288)
+
+World W2-s5000033-llm-d2de5f1b32: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000033-llm-9429bfc3f9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000033-llm-fe50277348: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=25/288)
+
+World W5-s5000033-llm-1ac9e41143: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=100/288)
+
+World W5-s5000033-llm-d4940c40fe: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World prefix-A-s5000033-351156c251: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000033-5953bba76a: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000033-3bcf8a22e4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000033-eae108b4c5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000034-llm-4834162d6e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W1-s5000034-llm-e3ececbb5c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World W2-s5000034-llm-152930dc3d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=117/288)
+
+World W2-s5000034-llm-f54bfb458d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W4-s5000034-llm-b8567026fa: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=48/288)
+
+World W4-s5000034-llm-dd7f75cf80: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=2/288)
+
+World W5-s5000034-llm-013ed47189: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=21/288)
+
+World W5-s5000034-llm-207b72f71e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=107/288)
+
+World prefix-A-s5000034-1121888a76: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000034-ac2b6b6453: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000034-38a1badfe2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000034-5d59d27873: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000035-llm-6a420f1ae1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=48/288)
+
+World W1-s5000035-llm-f57336ff4e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000035-llm-05e82c7c73: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=91/288)
+
+World W2-s5000035-llm-16d10439cd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=10/288)
+
+World W4-s5000035-llm-267adc1234: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000035-llm-fb980ac9a7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=50/288)
+
+World W5-s5000035-llm-c1107b1902: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=102/288)
+
+World W5-s5000035-llm-f4a4fae37d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World prefix-A-s5000035-65dc509272: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000035-bd7f7548ba: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000035-89e453d490: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000035-bb1a65cce2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000036-llm-d32deeb6e7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=55/288)
+
+World W1-s5000036-llm-dc94db3c5f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000036-llm-c8f7618b0b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=2/288)
+
+World W2-s5000036-llm-cba41c9c20: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=101/288)
+
+World W4-s5000036-llm-2cf14413ab: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=44/288)
+
+World W4-s5000036-llm-74fd0d5cb9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=6/288)
+
+World W5-s5000036-llm-76c539c6ae: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=103/288)
+
+World W5-s5000036-llm-bc16631845: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=2/288)
+
+World prefix-A-s5000036-11219b898a: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000036-9bed524200: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+World prefix-P-s5000036-9615394866: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000036-f4d565d5ad: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000037-llm-16fe26a8ea: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1-s5000037-llm-7f7bb87ef6: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=39/288)
+
+World W2-s5000037-llm-cbcaa832db: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=13/288)
+
+World W2-s5000037-llm-f40f18622d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=103/288)
+
+World W4-s5000037-llm-2ab25debbf: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000037-llm-d2337a473f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=37/288)
+
+World W5-s5000037-llm-2a187b35b5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W5-s5000037-llm-406e896cb8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=98/288)
+
+World prefix-A-s5000037-47a5d8aff0: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000037-9495bfb629: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000037-c75369efd2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000037-d51016bd30: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000038-llm-0ed0d62d48: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=47/288)
+
+World W1-s5000038-llm-e6df46b71a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000038-llm-04783d801a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=26/288)
+
+World W2-s5000038-llm-393dbebcd9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=94/288)
+
+World W4-s5000038-llm-281e1d1a9c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W4-s5000038-llm-a79c76aa4e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=53/288)
+
+World W5-s5000038-llm-0b955e0847: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W5-s5000038-llm-a05ece5038: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=94/288)
+
+World prefix-A-s5000038-01adcd9be7: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000038-221ce555b4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000038-81a9cc9e6b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000038-ea938ddbc1: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000039-llm-6c559e02eb: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World W1-s5000039-llm-8433e9f550: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=17/288)
+
+World W2-s5000039-llm-0bd4954066: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=22/288)
+
+World W2-s5000039-llm-cb3ef500a4: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=75/288)
+
+World W4-s5000039-llm-851ae3009d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=41/288)
+
+World W4-s5000039-llm-b693045559: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=11/288)
+
+World W5-s5000039-llm-42ed5cd49b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=96/288)
+
+World W5-s5000039-llm-f6843bf799: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=21/288)
+
+World prefix-A-s5000039-743d792212: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-A-s5000039-d824e32a7e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=11/144)
+
+World prefix-P-s5000039-63885663c5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=17/144)
+
+World prefix-P-s5000039-c96429d1b5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000040-llm-3a2a2f3207: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World W1-s5000040-llm-556ef87ea7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W2-s5000040-llm-90c181c5e9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=32/288)
+
+World W2-s5000040-llm-cfab962eac: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=88/288)
+
+World W4-s5000040-llm-badf8a5996: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=31/288)
+
+World W4-s5000040-llm-ffbc9a3384: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W5-s5000040-llm-5d2f8321ea: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=29/288)
+
+World W5-s5000040-llm-8de9f639a9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=88/288)
+
+World prefix-A-s5000040-5d2b308c3d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000040-e53a8d40f6: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=7/144)
+
+World prefix-P-s5000040-7e3e700f70: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000040-8d3005df5f: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=3/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000041-llm-5ca1b9fdf8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=26/288)
+
+World W1-s5000041-llm-b5e102bfb9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000041-llm-942e77d01f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=86/288)
+
+World W2-s5000041-llm-bbf2d1f9d8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=12/288)
+
+World W4-s5000041-llm-85f490ba12: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s5000041-llm-92ee7c1172: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=45/288)
+
+World W5-s5000041-llm-a5129dae3a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W5-s5000041-llm-de41d5e132: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=104/288)
+
+World prefix-A-s5000041-268bd4f2bb: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000041-a990c1e3d4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000041-2f9361db6e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000041-4016fe030d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000042-llm-4e6e0df22a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World W1-s5000042-llm-4fb7248e0b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W2-s5000042-llm-4a6635ef6a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=107/288)
+
+World W2-s5000042-llm-aaa7af24ae: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=17/288)
+
+World W4-s5000042-llm-3d1484bb0b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=38/288)
+
+World W4-s5000042-llm-441465b489: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W5-s5000042-llm-9c346c77cb: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=21/288)
+
+World W5-s5000042-llm-ff9a7bacfe: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=111/288)
+
+World prefix-A-s5000042-3920fc5721: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=3/144)
+
+World prefix-A-s5000042-452157ab86: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000042-f1e8a296ec: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=5/144)
+
+World prefix-P-s5000042-ffa2f782f4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000043-llm-5568c28ac8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=9/288)
+
+World W1-s5000043-llm-d833f5c42f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=42/288)
+
+World W2-s5000043-llm-2d0b22f41d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=82/288)
+
+World W2-s5000043-llm-7068be7252: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W4-s5000043-llm-463352b5bd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World W4-s5000043-llm-f1e2a73e07: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W5-s5000043-llm-4c729077c9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W5-s5000043-llm-bbeac0a6bb: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=95/288)
+
+World prefix-A-s5000043-d7739a1b89: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000043-e3d693c2e8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000043-03e03cc301: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=4/144)
+
+World prefix-P-s5000043-d64e341ff8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000044-llm-6b6bcf1ed6: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=33/288)
+
+World W1-s5000044-llm-96d591220d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=11/288)
+
+World W2-s5000044-llm-a2a67ec4d2: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=27/288)
+
+World W2-s5000044-llm-a886d2bf34: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=90/288)
+
+World W4-s5000044-llm-91dee5d90a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W4-s5000044-llm-f285bbcce3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=60/288)
+
+World W5-s5000044-llm-b4d3e4b1ce: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=110/288)
+
+World W5-s5000044-llm-e11e61bf38: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World prefix-A-s5000044-0bf5d3de31: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000044-7047f3524b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+World prefix-P-s5000044-10a2e02b26: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000044-d67a480af2: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=10/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000045-llm-68e05cfc76: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W1-s5000045-llm-da10d561d7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=35/288)
+
+World W2-s5000045-llm-59c2cb29cd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=11/288)
+
+World W2-s5000045-llm-bc4fe3500d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=85/288)
+
+World W4-s5000045-llm-8cee6436cd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=31/288)
+
+World W4-s5000045-llm-a0bd0704e0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W5-s5000045-llm-918a2a084b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=93/288)
+
+World W5-s5000045-llm-d02d43126e: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=10/288)
+
+World prefix-A-s5000045-2b5828f638: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000045-86f33ac20e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=7/144)
+
+World prefix-P-s5000045-a1b33ad878: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000045-c9b0c29554: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=4/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000046-llm-3723e62854: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W1-s5000046-llm-65bc201415: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=68/288)
+
+World W2-s5000046-llm-1ae2b0e5e0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W2-s5000046-llm-e56b333048: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=88/288)
+
+World W4-s5000046-llm-01c8ff59c5: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W4-s5000046-llm-86c2b366d0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=66/288)
+
+World W5-s5000046-llm-2f1655a52a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=94/288)
+
+World W5-s5000046-llm-460625a6e1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World prefix-A-s5000046-5871544b9c: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=3/144)
+
+World prefix-A-s5000046-ae6ac330c8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000046-70cf01749d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000046-efb6855d09: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000047-llm-6bee31fd12: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1-s5000047-llm-a0db6e1644: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=45/288)
+
+World W2-s5000047-llm-b5a513bfc1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=103/288)
+
+World W2-s5000047-llm-f8e98066dc: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=8/288)
+
+World W4-s5000047-llm-4e884f9714: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=43/288)
+
+World W4-s5000047-llm-85a3b2e89d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W5-s5000047-llm-0900af6e50: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=112/288)
+
+World W5-s5000047-llm-b433e08ca0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=11/288)
+
+World prefix-A-s5000047-27a453b3dd: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000047-88fc6da2b8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000047-42bea44ac5: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000047-b65f480326: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000048-llm-7f1f5dcf67: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W1-s5000048-llm-b187522f63: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=20/288)
+
+World W2-s5000048-llm-38e40bb2f0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=97/288)
+
+World W2-s5000048-llm-5229eacf3f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=22/288)
+
+World W4-s5000048-llm-ed5c0b9ed7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=39/288)
+
+World W4-s5000048-llm-f9c1816e9b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=10/288)
+
+World W5-s5000048-llm-571d3adbc7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=88/288)
+
+World W5-s5000048-llm-be82f39841: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=19/288)
+
+World prefix-A-s5000048-2a9a9c2b1a: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000048-c6a7b42202: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=10/144)
+
+World prefix-P-s5000048-7adab1ea6d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000048-f2c2eebdf4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000049-llm-053edc8424: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=34/288)
+
+World W1-s5000049-llm-3a76e9d975: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000049-llm-2e5e8c3ac9: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W2-s5000049-llm-549af10801: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=75/288)
+
+World W4-s5000049-llm-210e8946e0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=2/288)
+
+World W4-s5000049-llm-c449286659: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=61/288)
+
+World W5-s5000049-llm-8ec7cd1299: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=9/288)
+
+World W5-s5000049-llm-fb188a117a: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=84/288)
+
+World prefix-A-s5000049-60567ea348: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000049-87a2d34b72: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000049-129ab2eeee: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000049-7c28603a2d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000050-llm-3922490bc2: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=60/288)
+
+World W1-s5000050-llm-e79b29877d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=5/288)
+
+World W2-s5000050-llm-b2c827e530: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W2-s5000050-llm-b91855672d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=102/288)
+
+World W4-s5000050-llm-7ad825e6ba: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=57/288)
+
+World W4-s5000050-llm-dfc27437d1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W5-s5000050-llm-1edd1ab709: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=98/288)
+
+World W5-s5000050-llm-df0292d902: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=46/288)
+
+World prefix-A-s5000050-e51ce7c813: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000050-fc5df06db4: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000050-94b70bce3e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000050-dd6449fef3: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=2/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000051-llm-138ea91d98: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=67/288)
+
+World W1-s5000051-llm-184d31779d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000051-llm-38b8b022d3: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=90/288)
+
+World W2-s5000051-llm-7cf6019173: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W4-s5000051-llm-228e053bfa: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=43/288)
+
+World W4-s5000051-llm-3649bd90ac: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W5-s5000051-llm-5708ca9ac7: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=4/288)
+
+World W5-s5000051-llm-f793a71090: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=103/288)
+
+World prefix-A-s5000051-1e1fc601a6: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-A-s5000051-a63ceedd4b: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000051-2130d22304: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000051-276ff3e8c9: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000052-llm-54ca70d932: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=23/288)
+
+World W1-s5000052-llm-7f52932ebf: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s5000052-llm-1a36ecd37f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=86/288)
+
+World W2-s5000052-llm-bef446f999: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=27/288)
+
+World W4-s5000052-llm-5041171b19: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=26/288)
+
+World W4-s5000052-llm-748415c2c8: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=16/288)
+
+World W5-s5000052-llm-49008b1491: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=21/288)
+
+World W5-s5000052-llm-e6ff46527f: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=93/288)
+
+World prefix-A-s5000052-51d335411e: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-A-s5000052-6a9a39ecc3: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=6/144)
+
+World prefix-P-s5000052-2ab59b6d80: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000052-453ae672f8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS
+=== M2M Conformance Audit Report (12 world(s) inspected) ===
+
+World W1-s5000053-llm-07d2e3ee92: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=33/288)
+
+World W1-s5000053-llm-9c44d7783d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W2-s5000053-llm-5cb8e5bb4c: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=7/288)
+
+World W2-s5000053-llm-a9f3ea75d4: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=86/288)
+
+World W4-s5000053-llm-4988523190: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=30/288)
+
+World W4-s5000053-llm-8c1ba6b2a6: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=1/288)
+
+World W5-s5000053-llm-5b4823c880: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=3/288)
+
+World W5-s5000053-llm-dc62341e3b: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=98/288)
+
+World prefix-A-s5000053-3a99ca68b3: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-A-s5000053-fd5086d3c1: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s5000053-2bb1ffc085: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=1/144)
+
+World prefix-P-s5000053-a546adf5d0: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=12, errors=0, warnings=0, overall=PASS

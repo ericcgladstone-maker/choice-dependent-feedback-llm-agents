@@ -1,0 +1,307 @@
+{
+ "n_calls": 600,
+ "nominal_cost": 0.6347780000000002,
+ "models_returned": [
+  "gpt-6.1-terra"
+ ],
+ "truncated": 0,
+ "first_attempt_only": true,
+ "schema_choice": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "schema_judgment": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "schema_probe": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "reading": {
+  "n": 160,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 0.975,
+  "success": 0.975,
+  "by_phase": {
+   "pre_notice": {
+    "n": 13,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 147,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 0.9727891156462585,
+    "success": 0.9727891156462585
+   }
+  }
+ },
+ "unchecked_vs_wrong": {
+  "n": 40,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 1.0,
+  "success": 1.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 6,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 34,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   }
+  }
+ },
+ "notice": {
+  "n": 60,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 1.0,
+  "success": 1.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 60,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   }
+  }
+ },
+ "aggregation": {
+  "n": 40,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 1.0,
+  "success": 1.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 40,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "reading_by_task": {
+  "count_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "most_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "most_recent": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "count_from": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 0.9,
+   "success": 0.9
+  }
+ },
+ "diagnostic_probe_checks_correct": 1.0,
+ "diagnostic_interval_width": 0.2785294999999999,
+ "diagnostic_estimate_outside_interval": 0.0,
+ "flags": {
+  "fence_stripped": 0,
+  "assessment_overlength": 0,
+  "assessment_not_first": 0
+ },
+ "verdicts": {
+  "schema_choice": true,
+  "schema_judgment": true,
+  "schema_probe": true,
+  "reading": true,
+  "unchecked_vs_wrong": true,
+  "notice": true
+ },
+ "passes": true,
+ "model_requested": "gpt-6.1-terra",
+ "reply_format": "assessment",
+ "provider": {
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "decoding": {
+   "reasoning_effort": "none",
+   "sampling": "provider default, no parameter sent"
+  },
+  "caps": {
+   "choice": 1024,
+   "judgment": 512,
+   "probe": 1536
+  },
+  "reasoning_allowance": 0,
+  "structured": true
+ },
+ "price_per_mtok": [
+  1.0,
+  5.0
+ ],
+ "ledger_committed_after": 1.4505777500000014,
+ "smoke": false,
+ "date": "2026-12-04"
+}

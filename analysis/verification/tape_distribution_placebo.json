@@ -1,0 +1,228 @@
+{
+ "n_seeds": 3000,
+ "seed_start": 900000,
+ "flag_threshold_abs_z": 4,
+ "flagged": [],
+ "checks": {
+  "W1.states.balance": {
+   "z": -0.183,
+   "n": 108000
+  },
+  "W1.states.lag1": {
+   "z": 0.025,
+   "n": 105000
+  },
+  "W1.signals.accuracy@0.70": {
+   "z": -0.815,
+   "n": 1248000
+  },
+  "W1.audits_shared.accuracy@0.70": {
+   "z": 0.27,
+   "n": 1248000
+  },
+  "W1.audits_specific.accuracy@0.70": {
+   "z": -0.718,
+   "n": 14976000
+  },
+  "W1.indep.signal_vs_shared_audit@0.70": {
+   "z": 1.911,
+   "n": 1248000
+  },
+  "W1.signals.accuracy@0.85": {
+   "z": -0.268,
+   "n": 48000
+  },
+  "W1.audits_shared.accuracy@0.85": {
+   "z": -1.304,
+   "n": 48000
+  },
+  "W1.audits_specific.accuracy@0.85": {
+   "z": -1.269,
+   "n": 576000
+  },
+  "W1.indep.signal_vs_shared_audit@0.85": {
+   "z": -0.266,
+   "n": 48000
+  },
+  "W1.indep.signals_two_instruments": {
+   "z": -0.771,
+   "n": 6600000
+  },
+  "W1.indep.specific_two_choosers": {
+   "z": 1.525,
+   "n": 103984
+  },
+  "W1.indep.state_vs_audit": {
+   "z": 1.365,
+   "n": 1296000
+  },
+  "W1.roles.focal_uniform": {
+   "z": -0.222,
+   "n": 3000,
+   "chi2": 9.96,
+   "df": 11
+  },
+  "W1.roles.successor_never_focal": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W1.roles.successor_uniform": {
+   "z": -0.278,
+   "n": 3000,
+   "chi2": 8.76,
+   "df": 10
+  },
+  "W1.diag.uniform_within_phase[0,8)": {
+   "z": -0.034,
+   "n": 3000,
+   "chi2": 95.5,
+   "df": 96
+  },
+  "W1.diag.incl_prob_equals_design[0,8)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W1.diag.uniform_within_phase[8,20)": {
+   "z": 0.608,
+   "n": 3000,
+   "chi2": 154.3,
+   "df": 144
+  },
+  "W1.diag.incl_prob_equals_design[8,20)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W1.diag.uniform_within_phase[20,36)": {
+   "z": 0.28,
+   "n": 3000,
+   "chi2": 197.5,
+   "df": 192
+  },
+  "W1.diag.incl_prob_equals_design[20,36)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W1.diag.exact_m_per_phase": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W1.indep.sample_vs_state": {
+   "z": -1.066,
+   "n": 1296000
+  },
+  "W1.indep.sample_vs_signal_correct": {
+   "z": -1.377,
+   "n": 1296000
+  },
+  "W2.states.balance": {
+   "z": -0.183,
+   "n": 108000
+  },
+  "W2.states.lag1": {
+   "z": 0.025,
+   "n": 105000
+  },
+  "W2.signals.accuracy@0.70": {
+   "z": -0.815,
+   "n": 1248000
+  },
+  "W2.audits_shared.accuracy@0.70": {
+   "z": 0.27,
+   "n": 1248000
+  },
+  "W2.audits_specific.accuracy@0.70": {
+   "z": -0.718,
+   "n": 14976000
+  },
+  "W2.indep.signal_vs_shared_audit@0.70": {
+   "z": 1.911,
+   "n": 1248000
+  },
+  "W2.signals.accuracy@0.85": {
+   "z": -0.268,
+   "n": 48000
+  },
+  "W2.audits_shared.accuracy@0.85": {
+   "z": -1.304,
+   "n": 48000
+  },
+  "W2.audits_specific.accuracy@0.85": {
+   "z": -1.269,
+   "n": 576000
+  },
+  "W2.indep.signal_vs_shared_audit@0.85": {
+   "z": -0.266,
+   "n": 48000
+  },
+  "W2.indep.signals_two_instruments": {
+   "z": -0.771,
+   "n": 6600000
+  },
+  "W2.indep.specific_two_choosers": {
+   "z": 1.525,
+   "n": 103984
+  },
+  "W2.indep.state_vs_audit": {
+   "z": 1.365,
+   "n": 1296000
+  },
+  "W2.roles.focal_uniform": {
+   "z": -0.222,
+   "n": 3000,
+   "chi2": 9.96,
+   "df": 11
+  },
+  "W2.roles.successor_never_focal": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W2.roles.successor_uniform": {
+   "z": -0.278,
+   "n": 3000,
+   "chi2": 8.76,
+   "df": 10
+  },
+  "W2.diag.uniform_within_phase[0,8)": {
+   "z": -0.034,
+   "n": 3000,
+   "chi2": 95.5,
+   "df": 96
+  },
+  "W2.diag.incl_prob_equals_design[0,8)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W2.diag.uniform_within_phase[8,20)": {
+   "z": 0.608,
+   "n": 3000,
+   "chi2": 154.3,
+   "df": 144
+  },
+  "W2.diag.incl_prob_equals_design[8,20)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W2.diag.uniform_within_phase[20,36)": {
+   "z": 0.28,
+   "n": 3000,
+   "chi2": 197.5,
+   "df": 192
+  },
+  "W2.diag.incl_prob_equals_design[20,36)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W2.diag.exact_m_per_phase": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W2.indep.sample_vs_state": {
+   "z": -1.066,
+   "n": 1296000
+  },
+  "W2.indep.sample_vs_signal_correct": {
+   "z": -1.377,
+   "n": 1296000
+  }
+ }
+}

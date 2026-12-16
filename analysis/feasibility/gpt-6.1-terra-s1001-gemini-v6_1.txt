@@ -1,0 +1,17 @@
+=== M2M Conformance Audit Report (7 world(s) inspected) ===
+
+World W1-s1001-llm-8db1cf688d: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W2-s1001-llm-0b5e5140c0: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s1001-llm-3827ab2320-r1: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W4-s1001-llm-74ad188ebf: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World W5-s1001-llm-e43a3159fd: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=0/288)
+
+World prefix-A-s1001-e15d6c669d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s1001-b9bb75659d: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+SUMMARY: worlds=7, errors=0, warnings=0, overall=PASS

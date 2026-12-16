@@ -1,0 +1,363 @@
+[
+ {
+  "world": "W1-s1002-llm-bf6b19bc10",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.3701,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 241833,
+  "output_tokens": 25661,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": true,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ],
+  "metrics": {
+   "G": -0.0404040404040404,
+   "early_F": 0.03472222222222223,
+   "H_W": 0.2312008978675645,
+   "O_W": 1.9972451790633607,
+   "H_V": 0.22106481481481485,
+   "U": 0.22222222222222227,
+   "U_rel": 0.24201388888888892,
+   "F_ret": -0.024305555555555556,
+   "dC_S": 5.551115123125783e-17,
+   "displaced": 1.0,
+   "rmst_disp": 0.0,
+   "disp_confirm": 2.0,
+   "persist_W": 0.9368686868686869,
+   "coverage": 11.0,
+   "regret_V": 0.0,
+   "regret_V_valid": 0.0,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.75,
+   "acc_equalization": 0.375,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.7361111111111112
+  },
+  "switch_round": {
+   "turnover": 0.08333333333333333,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.08333333333333333,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": 0.009259259259259245,
+   "jaccard_change": 0.045454545454545414
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9097222222222222,
+   "19": 0.8958333333333334
+  }
+ },
+ {
+  "world": "W2-s1002-llm-635636886a",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.389,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 259758,
+  "output_tokens": 25857,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": true,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ],
+  "metrics": {
+   "G": -0.017676767676767676,
+   "early_F": 0.03472222222222223,
+   "H_W": 0.19781144781144783,
+   "O_W": 1.6694214876033058,
+   "H_V": 0.18451003086419757,
+   "U": 0.1371527777777778,
+   "U_rel": 0.14774305555555556,
+   "F_ret": -0.03125,
+   "dC_S": -0.024463383838383812,
+   "displaced": 1.0,
+   "rmst_disp": 0.0,
+   "disp_confirm": 2.0,
+   "persist_W": 0.8282828282828284,
+   "coverage": 11.0,
+   "regret_V": 0.02411718749999998,
+   "regret_V_valid": 0.02411718749999998,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.75,
+   "acc_equalization": 0.625,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.8194444444444444
+  },
+  "switch_round": {
+   "turnover": 0.16666666666666666,
+   "rank_departure": 0.1527777777777778,
+   "turnover_valid": 0.16666666666666666,
+   "rank_departure_valid": 0.1527777777777778,
+   "n_valid": 12,
+   "hhi_change": -0.0015432098765432167,
+   "jaccard_change": -0.021212121212121238
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9097222222222222,
+   "19": 0.9097222222222222
+  }
+ },
+ {
+  "world": "W4-s1002-llm-8c7e402c83",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.3688,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 241272,
+  "output_tokens": 25506,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": true,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ],
+  "metrics": {
+   "G": 0.21212121212121213,
+   "early_F": 0.1527777777777778,
+   "H_W": 0.27497194163860833,
+   "O_W": 2.4269972451790633,
+   "H_V": 0.23553240740740744,
+   "U": 0.21701388888888892,
+   "U_rel": 0.24895833333333336,
+   "F_ret": 0.10243055555555555,
+   "dC_S": -0.005208333333333315,
+   "displaced": 1.0,
+   "rmst_disp": 0.0,
+   "disp_confirm": 2.0,
+   "persist_W": 0.9570707070707072,
+   "coverage": 11.0,
+   "regret_V": 0.001476562499999997,
+   "regret_V_valid": 0.001476562499999997,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 1.0,
+   "acc_equalization": 0.625,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.875
+  },
+  "switch_round": {
+   "turnover": 0.08333333333333333,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.08333333333333333,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": 0.003086419753086378,
+   "jaccard_change": 0.009090909090909038
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.8680555555555556,
+   "19": 0.8958333333333334
+  }
+ },
+ {
+  "world": "W4-s1002-llm-a059451644-r1",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.3693,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 240704,
+  "output_tokens": 25727,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": true,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ],
+  "metrics": {
+   "G": 0.2222222222222223,
+   "early_F": 0.1527777777777778,
+   "H_W": 0.28324915824915825,
+   "O_W": 2.5082644628099175,
+   "H_V": 0.22444058641975312,
+   "U": 0.22048611111111116,
+   "U_rel": 0.2480902777777778,
+   "F_ret": 0.05555555555555555,
+   "dC_S": -0.0017361111111110494,
+   "displaced": 1.0,
+   "rmst_disp": 0.0,
+   "disp_confirm": 2.0,
+   "persist_W": 0.9823232323232325,
+   "coverage": 11.0,
+   "regret_V": 0.000492187499999999,
+   "regret_V_valid": 0.000492187499999999,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 1.0,
+   "acc_equalization": 0.625,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.875
+  },
+  "switch_round": {
+   "turnover": 0.08333333333333333,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.08333333333333333,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": 0.003086419753086378,
+   "jaccard_change": 0.009090909090909038
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.8680555555555556,
+   "19": 0.875
+  }
+ },
+ {
+  "world": "W5-s1002-llm-20211b0a0a",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.3858,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 257916,
+  "output_tokens": 25576,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": true,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ],
+  "metrics": {
+   "G": 0.1767676767676768,
+   "early_F": 0.1527777777777778,
+   "H_W": 0.2268518518518519,
+   "O_W": 1.9545454545454546,
+   "H_V": 0.19772376543209877,
+   "U": 0.13368055555555558,
+   "U_rel": 0.15989583333333335,
+   "F_ret": 0.1284722222222222,
+   "dC_S": -0.02035984848484848,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.914141414141414,
+   "coverage": 11.0,
+   "regret_V": 0.02510156249999998,
+   "regret_V_valid": 0.02510156249999998,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 1.0,
+   "acc_equalization": 0.625,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.875
+  },
+  "switch_round": {
+   "turnover": 0.0,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.0,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": 0.0,
+   "jaccard_change": 0.0
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.8680555555555556,
+   "19": 0.8888888888888888
+  }
+ },
+ {
+  "world": "prefix-A-s1002-b15abe476f",
+  "own_calls": 116,
+  "reused_calls": 0,
+  "own_cost": 0.1155,
+  "own_by_purpose": {
+   "choice": 96,
+   "judgment": 8,
+   "probe": 12
+  },
+  "input_tokens": 67255,
+  "output_tokens": 9641,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 116,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": false,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ]
+ },
+ {
+  "world": "prefix-P-s1002-076cd744e2",
+  "own_calls": 116,
+  "reused_calls": 0,
+  "own_cost": 0.1163,
+  "own_by_purpose": {
+   "choice": 96,
+   "judgment": 8,
+   "probe": 12
+  },
+  "input_tokens": 67277,
+  "output_tokens": 9797,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 116,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 0,
+  "complete": false,
+  "models_returned": [
+   "gpt-6.1-terra"
+  ]
+ }
+]

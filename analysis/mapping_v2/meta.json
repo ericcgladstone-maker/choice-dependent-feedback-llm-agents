@@ -1,0 +1,46 @@
+{
+ "seeds": {
+  "A": [
+   600000,
+   600399
+  ],
+  "C": [
+   700000,
+   700999
+  ],
+  "D": [
+   800000,
+   800399
+  ]
+ },
+ "base": {
+  "N": 12,
+  "k": 3,
+  "r0": 0.7,
+  "d_adv": 0.2,
+  "d_rev": 0.15,
+  "L": 4,
+  "E": 12,
+  "P": 16,
+  "history": "A",
+  "regime": "S",
+  "regime_adv": null,
+  "audit_mode": "shared",
+  "reversal": true,
+  "announce": false,
+  "popularity": false,
+  "extra_m": 0,
+  "extra_mode": "random",
+  "focal_drop": 0.0,
+  "diag": "sampled",
+  "judg_per_phase": 8,
+  "cell": "custom"
+ },
+ "selected": {
+  "L": 8,
+  "k": 3,
+  "d_adv": 0.25,
+  "E": 12
+ },
+ "seconds": 5091.7517182827
+}

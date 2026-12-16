@@ -1,0 +1,670 @@
+{
+ "inputs": {
+  "unit_costs": {
+   "H-s": {
+    "branch": 0.08562,
+    "prefix": 0.0263
+   },
+   "T-s": {
+    "branch": 0.376315,
+    "prefix": 0.11473749999999999
+   },
+   "H-p": {
+    "branch": 0.09824374999999999,
+    "prefix": 0.028025
+   },
+   "T-p": {
+    "branch": 0.4317986075829245,
+    "prefix": 0.12226305846007603
+   }
+  },
+  "core_block_cost": {
+   "H-s": 0.39508,
+   "T-s": 1.7347350000000001,
+   "H-p": 0.44902499999999995,
+   "T-p": 1.97172054725185
+  },
+  "sd": {
+   "psi_SR": {
+    "H": 0.022147006930846574,
+    "T": 0.04073804496187293,
+    "H-phase": 0.03529335907952296
+   },
+   "psi_A": {
+    "H": 0.010309300264238975,
+    "T": 0.018268126611288467,
+    "H-phase": 0.02305229619129487
+   },
+   "theta_format_psi_SR": {
+    "H": 0.0254516559473752,
+    "T": 0.05761229568964564
+   },
+   "theta_format_psi_A": {
+    "H": 0.017856231848145113,
+    "T": 0.025835032412833
+   },
+   "omit_any": {
+    "H": 0.12670327149787594,
+    "T": 0.08703882797784891,
+    "H-phase": 0.15525682978726663,
+    "theta_format_H": 0.1222775148324859
+   },
+   "omit_count_mean": {
+    "H": 0.21229430167438781,
+    "T": 0.6576525580063851,
+    "H-phase": 0.8475373497543635,
+    "theta_format_H": 0.7424737151110833
+   },
+   "novel_peers_eq_all": {
+    "H": 0.6529230735277347,
+    "T": 0.508874412840808,
+    "H-phase": 0.5767535245658872,
+    "theta_format_H": 0.8560270843530626
+   },
+   "first_ever_peers_eq_all": {
+    "H": 0.2390868763342349,
+    "T": 0.26243194054073904,
+    "H-phase": 0.1892423635878303,
+    "theta_format_H": 0.326725131103755
+   }
+  },
+  "mean_feasibility": {
+   "psi_SR": {
+    "H": 0.030934343434343467,
+    "T": 0.010732323232323232,
+    "H-phase": 0.06060606060606062
+   },
+   "psi_A": {
+    "H": 0.005050505050505076,
+    "T": 0.013888888888888895,
+    "H-phase": 0.058080808080808094
+   },
+   "omit_any": {
+    "H": 0.18863636363636363,
+    "T": 0.11363636363636365,
+    "H-phase": 0.4318181818181818
+   },
+   "omit_count_mean": {
+    "H": 0.35454545454545455,
+    "T": 0.5000000000000001,
+    "H-phase": 2.0681818181818183
+   },
+   "novel_peers_eq_all": {
+    "H": 1.0681818181818181,
+    "T": 0.5454545454545455,
+    "H-phase": 1.7045454545454548
+   },
+   "first_ever_peers_eq_all": {
+    "H": 0.29545454545454547,
+    "T": 0.13636363636363638,
+    "H-phase": 0.8636363636363638
+   }
+  },
+  "h_primary": 0.006,
+  "reference_max_psi_SR": -0.0119,
+  "contingency": 0.15,
+  "conservative_sd_two_sided_80": {
+   "H": 0.05017883398257632,
+   "T": 0.09230085136558053
+  },
+  "conservative_sd_one_sided_80": {
+   "H": 0.0382603932024654,
+   "T": 0.07037761912514076
+  }
+ },
+ "scenarios": {
+  "economical": {
+   "h_T": 0.015,
+   "deferred": [
+    "chooser-specific audits WI1, WI4",
+    "popularity WP4S, WP4F",
+    "rolling tally"
+   ],
+   "point": {
+    "n_H": 53,
+    "n_T": 29,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 20.939239999999998,
+     "Haiku core, phase tally": 23.798325,
+     "Terra core, session": 50.307315,
+     "Terra core, phase tally (cost estimated)": 57.179895870303646,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 175.1653458703037,
+    "total_with_contingency": 201.44014775084923
+   },
+   "two_sided_80": {
+    "n_H": 269,
+    "n_T": 146,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 106.27651999999999,
+     "Haiku core, phase tally": 120.78772499999998,
+     "Terra core, session": 253.27131000000003,
+     "Terra core, phase tally (cost estimated)": 287.8711998987701,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 791.1473248987701,
+    "total_with_contingency": 909.8194236335855
+   },
+   "one_sided_80": {
+    "n_H": 157,
+    "n_T": 85,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 62.02756,
+     "Haiku core, phase tally": 70.49692499999999,
+     "Terra core, session": 147.45247500000002,
+     "Terra core, phase tally (cost estimated)": 167.59624651640723,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 470.51377651640723,
+    "total_with_contingency": 541.0908429938683
+   },
+   "precision_at_point_n": {
+    "psi_SR": {
+     "H": 0.005962565709121355,
+     "T": 0.014827135470299197,
+     "H-phase": 0.009501914785341443
+    },
+    "psi_A": {
+     "H": 0.0027755389444959794,
+     "T": 0.006648919659931049,
+     "H-phase": 0.0062062937540910195
+    },
+    "theta_format_psi_SR": {
+     "H": 0.006852265476144546,
+     "T": 0.020968736073240308
+    },
+    "theta_format_psi_A": {
+     "H": 0.004807374470253119,
+     "T": 0.009402992358203596
+    },
+    "omit_any": {
+     "H": 0.03411190434110051,
+     "T": 0.03167890100792656,
+     "H-phase": 0.04179928476507055,
+     "theta_format_H": 0.03292037245544352
+    },
+    "omit_count_mean": {
+     "H": 0.05715529540213057,
+     "T": 0.23936110775751787,
+     "H-phase": 0.22817968832647986,
+     "theta_format_H": 0.19989375212048388
+    },
+    "novel_peers_eq_all": {
+     "H": 0.17578432792596674,
+     "T": 0.1852113881169602,
+     "H-phase": 0.1552774512117781,
+     "theta_format_H": 0.23046535160169382
+    },
+    "first_ever_peers_eq_all": {
+     "H": 0.06436857200536192,
+     "T": 0.09551548037645811,
+     "H-phase": 0.050949098059398165,
+     "theta_format_H": 0.08796313059865744
+    },
+    "module F cells W3, W6": {
+     "H": 0.009706353747124256,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module no-reversal W1n, W4n": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module announced WA1, WA4": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    }
+   }
+  },
+  "balanced": {
+   "h_T": 0.01,
+   "deferred": [
+    "rolling tally"
+   ],
+   "point": {
+    "n_H": 53,
+    "n_T": 64,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 20.939239999999998,
+     "Haiku core, phase tally": 23.798325,
+     "Terra core, session": 111.02304000000001,
+     "Terra core, phase tally (cost estimated)": 126.1901150241184,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "Haiku module: chooser-specific audits WI1, WI4 (30 seeds)": 6.7152,
+     "Haiku module: popularity WP4S, WP4F (30 seeds)": 6.439920000000001,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 318.04641002411836,
+    "total_with_contingency": 365.7533715277361
+   },
+   "two_sided_80": {
+    "n_H": 269,
+    "n_T": 328,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 106.27651999999999,
+     "Haiku core, phase tally": 120.78772499999998,
+     "Terra core, session": 568.9930800000001,
+     "Terra core, phase tally (cost estimated)": 646.7243394986068,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "Haiku module: chooser-specific audits WI1, WI4 (30 seeds)": 6.7152,
+     "Haiku module: popularity WP4S, WP4F (30 seeds)": 6.439920000000001,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 1478.8773544986072,
+    "total_with_contingency": 1700.7089576733981
+   },
+   "one_sided_80": {
+    "n_H": 157,
+    "n_T": 191,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 62.02756,
+     "Haiku core, phase tally": 70.49692499999999,
+     "Terra core, session": 331.33438500000005,
+     "Terra core, phase tally (cost estimated)": 376.59862452510333,
+     "Haiku module: F cells W3, W6 (20 seeds)": 3.4248000000000003,
+     "Haiku module: no-reversal W1n, W4n (30 seeds)": 6.7152,
+     "Haiku module: announced WA1, WA4 (30 seeds)": 6.7152,
+     "Haiku module: chooser-specific audits WI1, WI4 (30 seeds)": 6.7152,
+     "Haiku module: popularity WP4S, WP4F (30 seeds)": 6.439920000000001,
+     "validation: reason-free W4 (10 seeds)": 1.1192,
+     "validation: two-call W4 (10 seeds)": 1.63292,
+     "validation: elicited private judgment W4 (10 seeds)": 1.33325,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0
+    },
+    "subtotal": 876.5531845251033,
+    "total_with_contingency": 1008.0361622038688
+   },
+   "precision_at_point_n": {
+    "psi_SR": {
+     "H": 0.005962565709121355,
+     "T": 0.009980821015658867,
+     "H-phase": 0.009501914785341443
+    },
+    "psi_A": {
+     "H": 0.0027755389444959794,
+     "T": 0.004475691019765675,
+     "H-phase": 0.0062062937540910195
+    },
+    "theta_format_psi_SR": {
+     "H": 0.006852265476144546,
+     "T": 0.014115012443963182
+    },
+    "theta_format_psi_A": {
+     "H": 0.004807374470253119,
+     "T": 0.006329582941144085
+    },
+    "omit_any": {
+     "H": 0.03411190434110051,
+     "T": 0.021324512854572982,
+     "H-phase": 0.04179928476507055,
+     "theta_format_H": 0.03292037245544352
+    },
+    "omit_count_mean": {
+     "H": 0.05715529540213057,
+     "T": 0.16112487671156436,
+     "H-phase": 0.22817968832647986,
+     "theta_format_H": 0.19989375212048388
+    },
+    "novel_peers_eq_all": {
+     "H": 0.17578432792596674,
+     "T": 0.12467423114599796,
+     "H-phase": 0.1552774512117781,
+     "theta_format_H": 0.23046535160169382
+    },
+    "first_ever_peers_eq_all": {
+     "H": 0.06436857200536192,
+     "T": 0.06429582543248107,
+     "H-phase": 0.050949098059398165,
+     "theta_format_H": 0.08796313059865744
+    },
+    "module F cells W3, W6": {
+     "H": 0.009706353747124256,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module no-reversal W1n, W4n": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module announced WA1, WA4": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module chooser-specific audits WI1, WI4": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module popularity WP4S, WP4F": {
+     "H": 0.007925204647801977,
+     "note": "proxy SD: Haiku session psi_SR"
+    }
+   }
+  },
+  "comprehensive": {
+   "h_T": 0.006,
+   "deferred": [],
+   "point": {
+    "n_H": 53,
+    "n_T": 178,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 20.939239999999998,
+     "Haiku core, phase tally": 23.798325,
+     "Terra core, session": 308.78283000000005,
+     "Terra core, phase tally (cost estimated)": 350.9662574108293,
+     "Haiku module: F cells W3, W6 (n_H seeds)": 9.07572,
+     "Haiku module: no-reversal W1n, W4n (n_H seeds)": 11.863520000000001,
+     "Haiku module: announced WA1, WA4 (n_H seeds)": 11.863520000000001,
+     "Haiku module: chooser-specific audits WI1, WI4 (n_H seeds)": 11.863520000000001,
+     "Haiku module: popularity WP4S, WP4F (n_H seeds)": 11.377192,
+     "validation: reason-free W4 (20 seeds)": 2.2384,
+     "validation: two-call W4 (20 seeds)": 3.26584,
+     "validation: elicited private judgment W4 (20 seeds)": 2.6665,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0,
+     "Haiku core, rolling tally (optional extension, cost as phase)": 23.798325
+    },
+    "subtotal": 794.4991894108294,
+    "total_with_contingency": 913.6740678224538
+   },
+   "two_sided_80": {
+    "n_H": 269,
+    "n_T": 910,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 106.27651999999999,
+     "Haiku core, phase tally": 120.78772499999998,
+     "Terra core, session": 1578.60885,
+     "Terra core, phase tally (cost estimated)": 1794.2656979991834,
+     "Haiku module: F cells W3, W6 (n_H seeds)": 46.06356,
+     "Haiku module: no-reversal W1n, W4n (n_H seeds)": 60.21296,
+     "Haiku module: announced WA1, WA4 (n_H seeds)": 60.21296,
+     "Haiku module: chooser-specific audits WI1, WI4 (n_H seeds)": 60.21296,
+     "Haiku module: popularity WP4S, WP4F (n_H seeds)": 57.74461600000001,
+     "validation: reason-free W4 (20 seeds)": 2.2384,
+     "validation: two-call W4 (20 seeds)": 3.26584,
+     "validation: elicited private judgment W4 (20 seeds)": 2.6665,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0,
+     "Haiku core, rolling tally (optional extension, cost as phase)": 120.78772499999998
+    },
+    "subtotal": 4015.344313999183,
+    "total_with_contingency": 4617.6459610990605
+   },
+   "one_sided_80": {
+    "n_H": 157,
+    "n_T": 529,
+    "items": {
+     "Haiku core, session (W1, W2, W4, W5)": 62.02756,
+     "Haiku core, phase tally": 70.49692499999999,
+     "Terra core, session": 917.6748150000001,
+     "Terra core, phase tally (cost estimated)": 1043.0401694962286,
+     "Haiku module: F cells W3, W6 (n_H seeds)": 26.88468,
+     "Haiku module: no-reversal W1n, W4n (n_H seeds)": 35.142880000000005,
+     "Haiku module: announced WA1, WA4 (n_H seeds)": 35.142880000000005,
+     "Haiku module: chooser-specific audits WI1, WI4 (n_H seeds)": 35.142880000000005,
+     "Haiku module: popularity WP4S, WP4F (n_H seeds)": 33.702248000000004,
+     "validation: reason-free W4 (20 seeds)": 2.2384,
+     "validation: two-call W4 (20 seeds)": 3.26584,
+     "validation: elicited private judgment W4 (20 seeds)": 2.6665,
+     "validation: LLM shadow replay, one-step problems (allowance)": 2.0,
+     "Haiku core, rolling tally (optional extension, cost as phase)": 70.49692499999999
+    },
+    "subtotal": 2339.9227024962283,
+    "total_with_contingency": 2690.9111078706624
+   },
+   "precision_at_point_n": {
+    "psi_SR": {
+     "H": 0.005962565709121355,
+     "T": 0.005984753306745744,
+     "H-phase": 0.009501914785341443
+    },
+    "psi_A": {
+     "H": 0.0027755389444959794,
+     "T": 0.0026837377995748606,
+     "H-phase": 0.0062062937540910195
+    },
+    "theta_format_psi_SR": {
+     "H": 0.006852265476144546,
+     "T": 0.00846371929385706
+    },
+    "theta_format_psi_A": {
+     "H": 0.004807374470253119,
+     "T": 0.0037953783940120945
+    },
+    "omit_any": {
+     "H": 0.03411190434110051,
+     "T": 0.012786718509521636,
+     "H-phase": 0.04179928476507055,
+     "theta_format_H": 0.03292037245544352
+    },
+    "omit_count_mean": {
+     "H": 0.05715529540213057,
+     "T": 0.09661456078469502,
+     "H-phase": 0.22817968832647986,
+     "theta_format_H": 0.19989375212048388
+    },
+    "novel_peers_eq_all": {
+     "H": 0.17578432792596674,
+     "T": 0.07475782963609623,
+     "H-phase": 0.1552774512117781,
+     "theta_format_H": 0.23046535160169382
+    },
+    "first_ever_peers_eq_all": {
+     "H": 0.06436857200536192,
+     "T": 0.03855340690543248,
+     "H-phase": 0.050949098059398165,
+     "theta_format_H": 0.08796313059865744
+    },
+    "module F cells W3, W6": {
+     "H": 0.005962565709121355,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module no-reversal W1n, W4n": {
+     "H": 0.005962565709121355,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module announced WA1, WA4": {
+     "H": 0.005962565709121355,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module chooser-specific audits WI1, WI4": {
+     "H": 0.005962565709121355,
+     "note": "proxy SD: Haiku session psi_SR"
+    },
+    "module popularity WP4S, WP4F": {
+     "H": 0.005962565709121355,
+     "note": "proxy SD: Haiku session psi_SR"
+    }
+   }
+  }
+ },
+ "final_allocation": {
+  "n_H": 157,
+  "n_T": 20,
+  "looks": [
+   20,
+   53,
+   100,
+   157
+  ],
+  "anthropic_items": {
+   "Haiku core, session (W1, W2, W4, W5), 157 seeds": 62.02756,
+   "Haiku core, phase tally, 157 seeds": 70.49692499999999,
+   "Haiku module: F cells W3, W6, 20 seeds (nested)": 3.4248000000000003,
+   "Haiku module: no-reversal W1n, W4n, 30 seeds (nested)": 6.7152,
+   "Haiku module: announced WA1, WA4, 30 seeds (nested)": 6.7152,
+   "Haiku module: chooser-specific audits WI1, WI4, 30 seeds (nested)": 6.7152,
+   "Haiku module: popularity WP4S, WP4F, 20 seeds (nested)": 4.29328,
+   "Haiku module: popularity WP4S alone, 10 seeds (nested)": 1.2048200000000002,
+   "validation: reason-free W4, 10 seeds": 1.1192,
+   "validation: LLM shadow replay, both tallies on fixed histories (allowance)": 2.0
+  },
+  "openai_items": {
+   "Terra core, session, 20 seeds": 34.694700000000005,
+   "Terra core, phase tally, 20 seeds (cost estimated from Haiku ratio)": 39.434410945037
+  },
+  "anthropic_nominal": 164.71218500000006,
+  "anthropic_with_contingency": 189.41901275000006,
+  "openai_nominal": 74.12911094503701,
+  "openai_with_contingency": 85.24847758679256,
+  "openai_ceiling": 90.0,
+  "t19": 2.093024054408263,
+  "z_bonferroni_4": 2.497705474412374,
+  "precision": {
+   "psi_SR": {
+    "Haiku": {
+     "n=20": 0.009706353747124256,
+     "n=53": 0.005962565709121355,
+     "n=100": 0.004340813358445928,
+     "n=157": 0.0034643462092975464
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.0044147533123582855,
+    "Terra_z": 0.017854235409817374,
+    "Terra_t19": 0.01906599193153854,
+    "Haiku_phase_n157": 0.005520764730074015
+   },
+   "psi_A": {
+    "Haiku": {
+     "n=20": 0.0045182500534937985,
+     "n=53": 0.0027755389444959794,
+     "n=100": 0.002020622851790839,
+     "n=157": 0.0016126325964698324
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.0020550414614380315,
+    "Terra_z": 0.008006359493185122,
+    "Terra_t19": 0.008549746432385923,
+    "Haiku_phase_n157": 0.0036059561084385294
+   },
+   "theta_format_psi_SR": {
+    "Haiku": {
+     "n=20": 0.01115468003630048,
+     "n=53": 0.006852265476144546,
+     "n=100": 0.0049885245656855395,
+     "n=157": 0.00398127602871817
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.005073497414324556,
+    "Terra_z": 0.025249701862365692,
+    "Terra_t19": 0.026963384369677813
+   },
+   "theta_format_psi_A": {
+    "Haiku": {
+     "n=20": 0.007825838653952038,
+     "n=53": 0.004807374470253119,
+     "n=100": 0.003499821442236442,
+     "n=157": 0.002793161591027462
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.0035594362228712597,
+    "Terra_z": 0.011322702180496979,
+    "Terra_t19": 0.012091167359531156
+   },
+   "omit_any": {
+    "Haiku": {
+     "n=20": 0.05553015709600899,
+     "n=53": 0.03411190434110051,
+     "n=100": 0.024833841213583684,
+     "n=157": 0.019819562963512637
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.02525685250736033,
+    "Terra_z": 0.03814644826391462,
+    "Terra_t19": 0.04073542541153757,
+    "Haiku_phase_n157": 0.024286054157138953,
+    "Haiku_theta_format_n157": 0.019127263847208018
+   },
+   "omit_count_mean": {
+    "Haiku": {
+     "n=20": 0.09304207999683659,
+     "n=53": 0.05715529540213057,
+     "n=100": 0.04160968312818001,
+     "n=157": 0.03320814237145416
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.042318448467472757,
+    "Terra_z": 0.2882289417546645,
+    "Terra_t19": 0.30779087156589335,
+    "Haiku_phase_n157": 0.13257605481533946,
+    "Haiku_theta_format_n157": 0.11614147268205263
+   },
+   "novel_peers_eq_all": {
+    "Haiku": {
+     "n=20": 0.28615615379127723,
+     "n=53": 0.17578432792596674,
+     "n=100": 0.127972922411436,
+     "n=157": 0.1021335109435597
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.13015277010443121,
+    "Terra_z": 0.22302404470797835,
+    "Terra_t19": 0.23816055626797072,
+    "Haiku_phase_n157": 0.09021868701119579,
+    "Haiku_theta_format_n157": 0.13390406179916267
+   },
+   "first_ever_peers_eq_all": {
+    "Haiku": {
+     "n=20": 0.10478444357024125,
+     "n=53": 0.06436857200536192,
+     "n=100": 0.046861027761510035,
+     "n=157": 0.0373991716491343
+    },
+    "Haiku_bonferroni_4_looks_n157": 0.047659242738025916,
+    "Terra_z": 0.11501586906918998,
+    "Terra_t19": 0.12282192887779894,
+    "Haiku_phase_n157": 0.029602242279559696,
+    "Haiku_theta_format_n157": 0.05110798822413476
+   },
+   "module F cells W3, W6": {
+    "Haiku": 0.009706353747124256,
+    "note": "proxy SD: Haiku session psi_SR"
+   },
+   "module no-reversal W1n, W4n": {
+    "Haiku": 0.007925204647801977,
+    "note": "proxy SD: Haiku session psi_SR"
+   },
+   "module announced WA1, WA4": {
+    "Haiku": 0.007925204647801977,
+    "note": "proxy SD: Haiku session psi_SR"
+   },
+   "module chooser-specific audits WI1, WI4": {
+    "Haiku": 0.007925204647801977,
+    "note": "proxy SD: Haiku session psi_SR"
+   },
+   "module popularity WP4S - W4": {
+    "Haiku": 0.007925204647801977,
+    "note": "proxy SD: Haiku session psi_SR"
+   },
+   "module popularity WP4F - W6": {
+    "Haiku": 0.009706353747124256,
+    "note": "proxy SD: Haiku session psi_SR"
+   }
+  },
+  "feasibility_terra_means": {
+   "psi_SR": 0.010732323232323232,
+   "psi_A": 0.013888888888888895,
+   "omit_any": 0.11363636363636365,
+   "omit_count_mean": 0.5000000000000001,
+   "novel_peers_eq_all": 0.5454545454545455,
+   "first_ever_peers_eq_all": 0.13636363636363638
+  }
+ }
+}

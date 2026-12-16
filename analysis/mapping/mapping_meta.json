@@ -1,0 +1,111 @@
+{
+ "core_seeds": [
+  100000,
+  100999
+ ],
+ "sweep_seeds": [
+  200000,
+  200199
+ ],
+ "base": {
+  "N": 12,
+  "k": 3,
+  "r0": 0.7,
+  "d_adv": 0.2,
+  "d_rev": 0.15,
+  "L": 4,
+  "E": 12,
+  "P": 16,
+  "history": "A",
+  "regime": "S",
+  "audit_mode": "shared",
+  "reversal": true,
+  "announce": false,
+  "popularity": false,
+  "extra_m": 0,
+  "extra_mode": "random",
+  "focal_drop": 0.0,
+  "diag": "sampled",
+  "judg_per_phase": 8,
+  "cell": "custom"
+ },
+ "sweep": {
+  "N": [
+   8,
+   12,
+   20
+  ],
+  "k": [
+   1,
+   2,
+   3
+  ],
+  "r0": [
+   0.6,
+   0.7,
+   0.8
+  ],
+  "d_adv": [
+   0.1,
+   0.2,
+   0.25
+  ],
+  "L": [
+   2,
+   4,
+   8
+  ],
+  "E": [
+   6,
+   12,
+   18
+  ],
+  "P": [
+   12,
+   16,
+   24
+  ],
+  "d_rev": [
+   0.05,
+   0.1,
+   0.15,
+   0.25
+  ]
+ },
+ "policies": {
+  "greedy": {
+   "kind": "greedy"
+  },
+  "thompson": {
+   "kind": "thompson"
+  },
+  "change_h40": {
+   "kind": "change_aware",
+   "hazard": 0.025
+  },
+  "change_h20": {
+   "kind": "change_aware",
+   "hazard": 0.05
+  },
+  "change_h10": {
+   "kind": "change_aware",
+   "hazard": 0.1
+  },
+  "random": {
+   "kind": "random"
+  },
+  "oracle": {
+   "kind": "oracle"
+  },
+  "ann_aware": {
+   "kind": "announcement_aware",
+   "hazard": 0.05
+  },
+  "ann_pooled": {
+   "kind": "announcement_pooled",
+   "hazard": 0.05
+  }
+ },
+ "n_jobs": 654,
+ "seconds": 2024.3195900917053
+}

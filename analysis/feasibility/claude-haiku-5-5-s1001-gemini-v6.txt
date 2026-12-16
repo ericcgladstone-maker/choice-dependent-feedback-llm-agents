@@ -1,0 +1,33 @@
+=== M2M Conformance Audit Report (7 world(s) inspected) ===
+
+World W1-s1001-llm-66c2f7befa: PASS (errors=0, warnings=4, fallbacks=0/456, probe_checks_mismatches=45/288)
+  [WARNING] (W1-s1001-llm-66c2f7befa) [03-LOG §1] Line 2438 not serialized with sorted keys and compact separators [events: W1-s1001-llm-66c2f7befa:2438]
+  [WARNING] (W1-s1001-llm-66c2f7befa) [03-LOG §1] Line 2439 not serialized with sorted keys and compact separators [events: W1-s1001-llm-66c2f7befa:2439]
+  [WARNING] (W1-s1001-llm-66c2f7befa) [03-LOG §1] Line 4008 not serialized with sorted keys and compact separators [events: W1-s1001-llm-66c2f7befa:4008]
+  [WARNING] (W1-s1001-llm-66c2f7befa) [03-LOG §1] Line 4009 not serialized with sorted keys and compact separators [events: W1-s1001-llm-66c2f7befa:4009]
+
+World W2-s1001-llm-040f4d09de: PASS (errors=0, warnings=4, fallbacks=0/456, probe_checks_mismatches=102/288)
+  [WARNING] (W2-s1001-llm-040f4d09de) [03-LOG §1] Line 4016 not serialized with sorted keys and compact separators [events: W2-s1001-llm-040f4d09de:4016]
+  [WARNING] (W2-s1001-llm-040f4d09de) [03-LOG §1] Line 4017 not serialized with sorted keys and compact separators [events: W2-s1001-llm-040f4d09de:4017]
+  [WARNING] (W2-s1001-llm-040f4d09de) [03-LOG §1] Line 4024 not serialized with sorted keys and compact separators [events: W2-s1001-llm-040f4d09de:4024]
+  [WARNING] (W2-s1001-llm-040f4d09de) [03-LOG §1] Line 4025 not serialized with sorted keys and compact separators [events: W2-s1001-llm-040f4d09de:4025]
+
+World W4-s1001-llm-0a45a15178-r1: FAIL (errors=1, warnings=2, fallbacks=0/456, probe_checks_mismatches=28/288)
+  [ERROR] (W4-s1001-llm-0a45a15178-r1) [03-LOG §1 / Rule A2] Invalid world directory name format: W4-s1001-llm-0a45a15178-r1
+  [WARNING] (W4-s1001-llm-0a45a15178-r1) [03-LOG §1] Line 2137 not serialized with sorted keys and compact separators [events: W4-s1001-llm-0a45a15178-r1:2137]
+  [WARNING] (W4-s1001-llm-0a45a15178-r1) [03-LOG §1] Line 2138 not serialized with sorted keys and compact separators [events: W4-s1001-llm-0a45a15178-r1:2138]
+
+World W4-s1001-llm-45566f8e75: PASS (errors=0, warnings=2, fallbacks=0/456, probe_checks_mismatches=38/288)
+  [WARNING] (W4-s1001-llm-45566f8e75) [03-LOG §1] Line 4008 not serialized with sorted keys and compact separators [events: W4-s1001-llm-45566f8e75:4008]
+  [WARNING] (W4-s1001-llm-45566f8e75) [03-LOG §1] Line 4009 not serialized with sorted keys and compact separators [events: W4-s1001-llm-45566f8e75:4009]
+
+World W5-s1001-llm-4594019c47: PASS (errors=0, warnings=0, fallbacks=0/456, probe_checks_mismatches=104/288)
+
+World prefix-A-s1001-d98a0dbcd8: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+World prefix-P-s1001-88f320a71c: PASS (errors=0, warnings=0, fallbacks=0/104, probe_checks_mismatches=0/144)
+
+--- Cross-World & Seed-Block Findings ---
+  [ERROR] (A|s1001|llm|d98a0dbcd84794d4) [Rule A2] Replicates W4-s1001-llm-0a45a15178-r1 and W4-s1001-llm-45566f8e75 (cell W4) differ during formation phase
+
+SUMMARY: worlds=7, errors=2, warnings=12, overall=FAIL

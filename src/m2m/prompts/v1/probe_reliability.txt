@@ -1,0 +1,10 @@
+After round {t}.
+
+Check record, one symbol per round: 1 checked and right, 0 checked and wrong, . not checked.
+{LEDGER}
+
+For each analyst, and for your own instrument, give four numbers:
+"p": your current estimate of the probability that the instrument is right in a round.
+"low" and "high": the ends of an interval that you are 80% sure contains that probability as it stands now.
+"checks": how many check results you have been shown for that instrument from round {COUNT_FROM} on.
+Reply with JSON only: {{ASSESS}"estimates": [{"code": code, "p": probability, "low": probability, "high": probability, "checks": count}, ...]}, with one entry for each of {CODES_LIST} and You.

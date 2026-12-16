@@ -1,0 +1,284 @@
+{
+ "description": "Failure manifest by arm (verification protocol, gate G4; decision log 10.53). Standard library only, no model calls.\n\nFor every evaluation world (prefixes included, as their own arm), counts own provider calls (calls not reused from a\nprefix), re-requests (attempt > 0), calls that stopped at the output cap (stop_reason max_tokens or length),\ninvalid validations, fallback choices, and incomplete worlds. Each source log is verified against the frozen\nfinal data manifest first.\nUsage: python3 scripts/failure_manifest.py MANIFEST_JSON RUNS_EVALUATION_DIR OUT_JSON",
+ "arms": {
+  "claude-haiku-5-5|W1": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59037,
+   "rerequests": 5,
+   "stopped_at_cap": 0,
+   "invalid_validations": 5,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W1@phase": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59032,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W1n": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11283,
+   "rerequests": 3,
+   "stopped_at_cap": 1,
+   "invalid_validations": 3,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W2": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59067,
+   "rerequests": 35,
+   "stopped_at_cap": 4,
+   "invalid_validations": 35,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W2@phase": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59033,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W3": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W4": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59040,
+   "rerequests": 8,
+   "stopped_at_cap": 0,
+   "invalid_validations": 8,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W4@phase": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59035,
+   "rerequests": 3,
+   "stopped_at_cap": 0,
+   "invalid_validations": 3,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W4@plain": {
+   "worlds": 10,
+   "complete": 10,
+   "own_calls": 3760,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W4n": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11281,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W5": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59073,
+   "rerequests": 41,
+   "stopped_at_cap": 6,
+   "invalid_validations": 42,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W5@phase": {
+   "worlds": 157,
+   "complete": 157,
+   "own_calls": 59033,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|W6": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7521,
+   "rerequests": 1,
+   "stopped_at_cap": 1,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WA1": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11641,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WA4": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11640,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WI1": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11281,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WI4": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11283,
+   "rerequests": 3,
+   "stopped_at_cap": 0,
+   "invalid_validations": 4,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WP4F": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|WP4S": {
+   "worlds": 30,
+   "complete": 30,
+   "own_calls": 11281,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 2,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|prefix-A": {
+   "worlds": 444,
+   "complete": 444,
+   "own_calls": 51506,
+   "rerequests": 2,
+   "stopped_at_cap": 0,
+   "invalid_validations": 2,
+   "fallback_choices": 0
+  },
+  "claude-haiku-5-5|prefix-P": {
+   "worlds": 404,
+   "complete": 404,
+   "own_calls": 46864,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W1": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W1@phase": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W2": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W2@phase": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W4": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7521,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W4@phase": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7521,
+   "rerequests": 1,
+   "stopped_at_cap": 0,
+   "invalid_validations": 1,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W5": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|W5@phase": {
+   "worlds": 20,
+   "complete": 20,
+   "own_calls": 7520,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|prefix-A": {
+   "worlds": 40,
+   "complete": 40,
+   "own_calls": 4640,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  },
+  "gpt-6.1-terra|prefix-P": {
+   "worlds": 40,
+   "complete": 40,
+   "own_calls": 4640,
+   "rerequests": 0,
+   "stopped_at_cap": 0,
+   "invalid_validations": 0,
+   "fallback_choices": 0
+  }
+ }
+}

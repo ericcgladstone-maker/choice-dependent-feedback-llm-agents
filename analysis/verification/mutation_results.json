@@ -1,0 +1,224 @@
+{
+ "assessment_shown_to_agents": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "appends the agent's previous assessment to its next prompt"
+ },
+ "json_extracted_from_prose": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_validators - assert (None)",
+  "file": "src/m2m/adapters/base.py",
+  "error_introduced": "accepts replies with free text before the JSON"
+ },
+ "duplicate_keys_accepted": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_validators - AssertionError: {\"assessmen...",
+  "file": "src/m2m/adapters/base.py",
+  "error_introduced": "accepts replies with duplicate keys, where the parser keeps the last value"
+ },
+ "schema_constrains_codes": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_reply_schemas_fix_syntax_not_content - assert ...",
+  "file": "src/m2m/schemas.py",
+  "error_introduced": "lets the output constraint decide eligibility, hiding content failures"
+ },
+ "assessment_optional": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_validators - KeyError: 'assessment'",
+  "file": "src/m2m/adapters/base.py",
+  "error_introduced": "accepts assessment-format replies that omit the assessment"
+ },
+ "leak_unobserved_audit": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "releases every audit of round 1 regardless of regime"
+ },
+ "regime_shown_before_notice": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3.py::test_counterfactual_hidden_information_changes_nothing_visible[W4-llm]",
+  "file": "src/m2m/memory.py",
+  "error_introduced": "states the arm's post-switch rule from round 1"
+ },
+ "notice_one_round_late": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3.py::test_phase_switch_release_volumes_and_instructions",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "gives the notice before round L + 2"
+ },
+ "eq_counts_include_formation": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_preswitch_classes_identical_across_arms_and_eq_counts_exclude_formation",
+  "file": "src/m2m/fastsim.py",
+  "error_introduced": "counts formation audits as equalization coverage"
+ },
+ "psi_sign_reversed": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_paired_contrast_recovers_psi_with_nominal_coverage",
+  "file": "src/m2m/analysis.py",
+  "error_introduced": "reverses the sign of psi_SR"
+ },
+ "branches_as_independent_units": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_paired_contrast_recovers_psi_with_nominal_coverage",
+  "file": "src/m2m/analysis.py",
+  "error_introduced": "treats every world, not every seed, as an independent unit"
+ },
+ "consultation_edge_reversed": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - assert [...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "delivers readings against the edge"
+ },
+ "cache_reused_across_runs": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_responses_not_reused_after_lost_log_and_model_change",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "reuses cached responses from another model or configuration"
+ },
+ "prefix_miss_pays_new_call": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_branch_stops_when_formation_prompts_diverge - ...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "a branch whose formation diverged silently buys new formation calls"
+ },
+ "prefix_fingerprint_includes_regime": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_branching_reproduces_unbranched_worlds_and_saves_calls",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "arms of one block can no longer share a prefix"
+ },
+ "probe_counts_whole_session": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_reliability_probe_counts_and_intervals - asser...",
+  "file": "src/m2m/memory.py",
+  "error_introduced": "asks for counts over the whole session, not the phase"
+ },
+ "change_aware_benchmark_without_hazard": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_change_aware_matched_benchmark_matches_change_aware_agent",
+  "file": "src/m2m/analysis.py",
+  "error_introduced": "change-aware benchmark collapses to the stationary one"
+ },
+ "empty_class_mean_zero": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_conditional_means_are_nan_for_empty_classes - ...",
+  "file": "src/m2m/fastsim.py",
+  "error_introduced": "averages empty conditioning classes in as zeros"
+ },
+ "judgment_view_drops_reading": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/memory.py",
+  "error_introduced": "drops one consulted reading from the judgment view"
+ },
+ "prefix_collision_allowed": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_prefix_identifier_collision_refused_and_detected",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "creates a second prefix under an identifier that already exists in the study"
+ },
+ "duplicate_ids_unreported": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_prefix_identifier_collision_refused_and_detected",
+  "file": "src/m2m/verify.py",
+  "error_introduced": "does not report two different logs under one world identifier"
+ },
+ "signal_differs_from_tape": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "logs one private signal that differs from the tape"
+ },
+ "prefix_calls_overcounted": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_branching_reproduces_unbranched_worlds_and_saves_calls",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "overstates the formation calls reused from the prefix"
+ },
+ "fallback_flag_without_fallback": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "flags an accepted choice as a fallback"
+ },
+ "release_rule_mislabelled": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - assert [...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "records the wrong rule on post-switch audit releases"
+ },
+ "probe_record_altered": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "changes probe check counts after validation"
+ },
+ "wave_id_nonzero": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/events.py",
+  "error_introduced": "writes a nonzero wave_id on one event"
+ },
+ "judgment_incl_prob_wrong": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "records a wrong inclusion probability on elicited judgments"
+ },
+ "design_incl_prob_wrong": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/environment.py",
+  "error_introduced": "computes inclusion probabilities that depart from the design, tape and records agreeing"
+ },
+ "checkpoint_episode_wrong": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/events.py",
+  "error_introduced": "names the wrong completed episode in one checkpoint"
+ },
+ "eligible_omits_peer": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "records an eligible set missing one peer"
+ },
+ "reused_call_wrong_source": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_branching_reproduces_unbranched_worlds_and_saves_calls",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "names a source other than the branch's prefix on reused calls"
+ },
+ "call_key_wrong_purpose": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - Assertio...",
+  "file": "src/m2m/engine.py",
+  "error_introduced": "writes a call key whose purpose differs from its view"
+ },
+ "cell_label_without_its_design": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_required.py::test_10_15_cell_label_carries_its_design[WA4]",
+  "file": "src/m2m/config.py",
+  "error_introduced": "runs WA4 worlds without the announcement while labelling them WA4"
+ },
+ "probe_schedule_shifted": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_interface.py::test_rerequest_and_fallback_logged - assert [...",
+  "file": "src/m2m/environment.py",
+  "error_introduced": "takes the first reliability probe a round late, manifest plan and probes agreeing"
+ },
+ "fallback_kept_in_behavioral_regret": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_fallback_choices_excluded_from_behavioral_outcomes",
+  "file": "src/m2m/metrics.py",
+  "error_introduced": "counts platform fallbacks as the agent's own choices in behavioral regret"
+ },
+ "turnover_excludes_only_later_fallback": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_r3a.py::test_fallback_choices_excluded_from_behavioral_outcomes",
+  "file": "src/m2m/analysis.py",
+  "error_introduced": "keeps a chooser in behavioral turnover when its earlier choice was a fallback"
+ }
+}

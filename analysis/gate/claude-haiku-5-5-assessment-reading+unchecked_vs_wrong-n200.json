@@ -1,0 +1,222 @@
+{
+ "n_calls": 200,
+ "nominal_cost": 0.03418260000000001,
+ "models_returned": [
+  "claude-haiku-5-5"
+ ],
+ "truncated": 0,
+ "first_attempt_only": true,
+ "schema_choice": {
+  "n": 0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "schema_judgment": {
+  "n": 0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "schema_probe": {
+  "n": 0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "reading": {
+  "n": 160,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 0.98125,
+  "success": 0.98125,
+  "by_phase": {
+   "pre_notice": {
+    "n": 27,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 133,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 0.9774436090225563,
+    "success": 0.9774436090225563
+   }
+  }
+ },
+ "unchecked_vs_wrong": {
+  "n": 40,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 0.975,
+  "success": 0.975,
+  "by_phase": {
+   "pre_notice": {
+    "n": 4,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 36,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 0.9722222222222222,
+    "success": 0.9722222222222222
+   }
+  }
+ },
+ "notice": {
+  "n": 0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "aggregation": {
+  "n": 0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "reading_by_task": {
+  "count_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 0.925,
+   "success": 0.925
+  },
+  "most_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "most_recent": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "count_from": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  }
+ },
+ "diagnostic_probe_checks_correct": null,
+ "diagnostic_interval_width": null,
+ "diagnostic_estimate_outside_interval": null,
+ "flags": {
+  "fence_stripped": 0,
+  "assessment_overlength": 0,
+  "assessment_not_first": 0
+ },
+ "verdicts": {
+  "schema_choice": false,
+  "schema_judgment": false,
+  "schema_probe": false,
+  "reading": true,
+  "unchecked_vs_wrong": true,
+  "notice": false
+ },
+ "passes": false,
+ "model_requested": "claude-haiku-5-5",
+ "reply_format": "assessment",
+ "provider": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "decoding": {
+   "thinking": "disabled",
+   "effort": null,
+   "sampling": "provider default, no parameter sent"
+  },
+  "caps": {
+   "choice": 1024,
+   "judgment": 512,
+   "probe": 1536
+  },
+  "reasoning_allowance": 0,
+  "structured": true
+ },
+ "price_per_mtok": [
+  0.1,
+  0.5
+ ],
+ "ledger_committed_after": 0.2983850000000001,
+ "smoke": false,
+ "date": "2026-12-04"
+}

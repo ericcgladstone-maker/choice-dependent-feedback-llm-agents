@@ -1,0 +1,11 @@
+{
+  "title": "Choice-dependent feedback and reliance on a formerly superior information source in language-model agents: code and data",
+  "upload_type": "software",
+  "description": "Experimental platform, event logs of all 2,624 language-model evaluation worlds, reference-learner and analysis code, and analysis outputs for the study of language-model analysts consulting information sources under selective or random feedback after the formerly most accurate source lost its advantage. Code is released under the MIT License. Data and analysis outputs are released under CC BY 4.0.",
+  "creators": [
+    {"name": "Gladstone, Eric", "affiliation": "Independent Researcher, Traverse City, MI, USA", "orcid": "0000-0003-4393-050X"}
+  ],
+  "license": "MIT",
+  "keywords": ["language-model agents", "hot stove effect", "selective feedback", "sampling", "information sources"],
+  "access_right": "open"
+}

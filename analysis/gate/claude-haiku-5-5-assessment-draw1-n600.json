@@ -1,0 +1,308 @@
+{
+ "n_calls": 600,
+ "nominal_cost": 0.1358964000000002,
+ "models_returned": [
+  "claude-haiku-5-5"
+ ],
+ "truncated": 1,
+ "first_attempt_only": true,
+ "schema_choice": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "schema_judgment": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "schema_probe": {
+  "n": 100,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   },
+   "post_notice": {
+    "n": 50,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0
+   }
+  }
+ },
+ "reading": {
+  "n": 160,
+  "raw_compliance": 0.99375,
+  "compliance": 0.99375,
+  "syntax_failure": 0.00625,
+  "content_failure": 0.0,
+  "truncated": 0.00625,
+  "refused": 0.0,
+  "accuracy_if_valid": 0.9685534591194969,
+  "success": 0.9625,
+  "by_phase": {
+   "pre_notice": {
+    "n": 12,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 148,
+    "raw_compliance": 0.9932432432432432,
+    "compliance": 0.9932432432432432,
+    "syntax_failure": 0.006756756756756757,
+    "content_failure": 0.0,
+    "truncated": 0.006756756756756757,
+    "refused": 0.0,
+    "accuracy_if_valid": 0.9659863945578231,
+    "success": 0.9594594594594594
+   }
+  }
+ },
+ "unchecked_vs_wrong": {
+  "n": 40,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 0.95,
+  "success": 0.95,
+  "by_phase": {
+   "pre_notice": {
+    "n": 6,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 34,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 0.9411764705882353,
+    "success": 0.9411764705882353
+   }
+  }
+ },
+ "notice": {
+  "n": 60,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 1.0,
+  "success": 1.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 0
+   },
+   "post_notice": {
+    "n": 60,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   }
+  }
+ },
+ "aggregation": {
+  "n": 40,
+  "raw_compliance": 1.0,
+  "compliance": 1.0,
+  "syntax_failure": 0.0,
+  "content_failure": 0.0,
+  "truncated": 0.0,
+  "refused": 0.0,
+  "accuracy_if_valid": 1.0,
+  "success": 1.0,
+  "by_phase": {
+   "pre_notice": {
+    "n": 40,
+    "raw_compliance": 1.0,
+    "compliance": 1.0,
+    "syntax_failure": 0.0,
+    "content_failure": 0.0,
+    "truncated": 0.0,
+    "refused": 0.0,
+    "accuracy_if_valid": 1.0,
+    "success": 1.0
+   },
+   "post_notice": {
+    "n": 0
+   }
+  }
+ },
+ "reading_by_task": {
+  "count_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 0.95,
+   "success": 0.95
+  },
+  "most_ones": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 1.0,
+   "success": 1.0
+  },
+  "most_recent": {
+   "n": 40,
+   "raw_compliance": 1.0,
+   "compliance": 1.0,
+   "syntax_failure": 0.0,
+   "content_failure": 0.0,
+   "truncated": 0.0,
+   "refused": 0.0,
+   "accuracy_if_valid": 0.975,
+   "success": 0.975
+  },
+  "count_from": {
+   "n": 40,
+   "raw_compliance": 0.975,
+   "compliance": 0.975,
+   "syntax_failure": 0.025,
+   "content_failure": 0.0,
+   "truncated": 0.025,
+   "refused": 0.0,
+   "accuracy_if_valid": 0.9487179487179487,
+   "success": 0.925
+  }
+ },
+ "diagnostic_probe_checks_correct": 0.8033333333333335,
+ "diagnostic_interval_width": 0.3380249999999998,
+ "diagnostic_estimate_outside_interval": 0.0,
+ "flags": {
+  "fence_stripped": 0,
+  "assessment_overlength": 47,
+  "assessment_not_first": 0
+ },
+ "verdicts": {
+  "schema_choice": true,
+  "schema_judgment": true,
+  "schema_probe": true,
+  "reading": true,
+  "unchecked_vs_wrong": true,
+  "notice": true
+ },
+ "passes": true,
+ "model_requested": "claude-haiku-5-5",
+ "reply_format": "assessment",
+ "provider": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "decoding": {
+   "thinking": "disabled",
+   "effort": null,
+   "sampling": "provider default, no parameter sent"
+  },
+  "caps": {
+   "choice": 1024,
+   "judgment": 512,
+   "probe": 1536
+  },
+  "reasoning_allowance": 0,
+  "structured": true
+ },
+ "price_per_mtok": [
+  0.1,
+  0.5
+ ],
+ "ledger_committed_after": 0.4501023999999996,
+ "smoke": false,
+ "date": "2026-12-04"
+}

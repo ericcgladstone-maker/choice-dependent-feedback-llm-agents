@@ -1,0 +1,58 @@
+{
+ "n_calls": 184,
+ "nominal_cost": 0.023851499999999956,
+ "models_returned": [
+  "claude-haiku-5-5"
+ ],
+ "truncated": 29,
+ "schema_choice": 0.85,
+ "valid_choice_set": 0.85,
+ "schema_judgment": 0.85,
+ "schema_probe": 0.25,
+ "reading": 0.3684210526315789,
+ "reading_by_task": {
+  "count_ones": 0.2,
+  "most_ones": 0.0,
+  "no_checks": 1.0,
+  "most_recent": 0.2
+ },
+ "unchecked_vs_wrong": 0.2,
+ "notice": 1.0,
+ "diagnostic_aggregation": 0.0,
+ "diagnostic_probe_checks_correct": 1.0,
+ "diagnostic_interval_width": 0.4414999999999999,
+ "diagnostic_estimate_outside_interval": 0.0,
+ "verdicts": {
+  "schema_choice": false,
+  "schema_judgment": false,
+  "schema_probe": false,
+  "valid_choice_set": false,
+  "reading": false,
+  "unchecked_vs_wrong": false,
+  "notice": true
+ },
+ "passes": false,
+ "model_requested": "claude-haiku-5-5",
+ "provider": {
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "decoding": {
+   "thinking": "disabled",
+   "effort": null,
+   "sampling": "provider default, no parameter sent"
+  },
+  "caps": {
+   "choice": 1024,
+   "judgment": 256,
+   "probe": 768
+  },
+  "reasoning_allowance": 0
+ },
+ "price_per_mtok": [
+  0.1,
+  0.5
+ ],
+ "ledger_committed_after": 0.025029499999999958,
+ "smoke": false,
+ "date": "2026-12-04"
+}

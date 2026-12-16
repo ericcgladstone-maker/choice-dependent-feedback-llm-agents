@@ -1,0 +1,74 @@
+{
+ "gemini_sends_temperature": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_request_shape - Assertio...",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "a sampling parameter is sent, against the call protocol"
+ },
+ "gemini_thinking_not_sent": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_request_shape - KeyError...",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "the model's default thinking applies instead of the recorded setting"
+ },
+ "gemini_schema_not_sent": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_request_shape - KeyError...",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "the reply schema is not enforced by the provider"
+ },
+ "gemini_thoughts_in_reply": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_response_parsing_excludes_thoughts_and_measures_them",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "hidden reasoning text is passed to the validator as the reply"
+ },
+ "gemini_thoughts_not_billed": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_response_parsing_excludes_thoughts_and_measures_them",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "thought tokens are neither measured nor billed"
+ },
+ "gemini_quota_not_stopped": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_quota_stops[429-{\"error\": {\"code\": 429, \"message\": \"Quota exceeded for metric generate_requests_per_day\"}}]",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "an exhausted quota does not stop the world cleanly"
+ },
+ "gemini_key_in_url": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_gemini_request_shape - Assertio...",
+  "file": "src/m2m/adapters/gemini_provider.py",
+  "error_introduced": "the API key is placed in the URL"
+ },
+ "compat_schema_not_strict": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_compat_request_shape_and_identity",
+  "file": "src/m2m/adapters/openai_compatible_provider.py",
+  "error_introduced": "the host may not enforce the schema"
+ },
+ "compat_extra_body_dropped": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_compat_request_shape_and_identity",
+  "file": "src/m2m/adapters/openai_compatible_provider.py",
+  "error_introduced": "the recorded host switch (for example thinking off) is not sent"
+ },
+ "compat_identity_no_quantization": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_compat_request_shape_and_identity",
+  "file": "src/m2m/adapters/openai_compatible_provider.py",
+  "error_introduced": "the served precision is missing from the run fingerprint"
+ },
+ "compat_reasoning_unmeasured": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_compat_measures_reasoning - Ass...",
+  "file": "src/m2m/adapters/openai_compatible_provider.py",
+  "error_introduced": "returned reasoning text goes unrecorded"
+ },
+ "compat_quota_not_stopped": {
+  "status": "killed",
+  "first_failure": "FAILED tests/test_extension_adapters.py::test_compat_quota_mapping[402-payment required-True]",
+  "file": "src/m2m/adapters/openai_compatible_provider.py",
+  "error_introduced": "an exhausted balance does not stop the world cleanly"
+ }
+}

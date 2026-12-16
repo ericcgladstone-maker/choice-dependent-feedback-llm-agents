@@ -1,0 +1,7 @@
+You are one of {N} analysts in a session of many rounds. In each round a new hidden state is drawn. It is A or B, each equally likely, independently of all earlier rounds.
+
+Each analyst has an instrument that gives one private reading of the state in each round. Every instrument is right more often than it is wrong, but instruments can differ in how often they are right. {CHANGE_SENTENCES}
+
+In each round you first choose exactly {k} other analysts to consult. Their readings for that round are then available to you alongside your own reading. In some rounds you are asked for your final judgment of the state. Your goal is for your final judgments to be correct as often as possible.
+
+You never learn the correct state of a round. What you learn about instruments comes from separate accuracy checks. After every round, instruments are tested on check questions, and you are told whether a tested instrument was right. {REGIME_SENTENCE} You are always told the result for your own instrument.{SOCIAL_SENTENCE}{ANNOUNCEMENT}

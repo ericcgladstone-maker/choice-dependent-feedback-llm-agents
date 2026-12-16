@@ -1,0 +1,20 @@
+{
+ "note": "Worlds flagged until Gemini adjudicates contract clarification 6 and a complete re-audit passes (decision log 10.37). Each result that uses one of these worlds is reported with this flag.",
+ "flags": [
+  {
+   "reason": "auditor v6.2 accepts, and the platform rejected, a reliability-probe reply with low above high (event 2156 of the prefix)",
+   "prefix": "prefix-A-s5000014-758ab0d04f",
+   "worlds": [
+    "WP4S-s5000014-llm-fb6d5a3487",
+    "WP4F-s5000014-llm-281eed2f7a"
+   ],
+   "affects": [
+    "popularity_S",
+    "popularity_F"
+   ],
+   "cleared": true,
+   "cleared_on": "2026-12-06",
+   "cleared_by": "Gemini accepted clarification 6 and issued v6.3 as a diff to v6.2. Auditor v6.3 = v6.2 plus that diff, MD5 1fe29169facd7b52ce8b418acc7d3d16. Re-audit: all 600 Haiku worlds of seeds 1 to 20 and all 240 Terra worlds pass. Against v6.2 the only changes are the prefix and these two worlds, from FAIL to PASS (decision log 10.44). Haiku seeds 21 to 53 are audited with v6.3 directly."
+  }
+ ]
+}

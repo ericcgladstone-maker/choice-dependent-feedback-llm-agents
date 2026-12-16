@@ -1,0 +1,2 @@
+verify.py worlds 600 of which prefixes 230 failures 0 crashes 230
+prefix worlds are outside verify.py's scope (230 listed in the full log, each raising KeyError in expected_ledger_rows)

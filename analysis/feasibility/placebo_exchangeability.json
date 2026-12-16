@@ -1,0 +1,156 @@
+{
+ "invariance": {
+  "greedy|W1": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  },
+  "greedy|W2": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  },
+  "thompson|W1": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  },
+  "thompson|W2": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  },
+  "change_aware|W1": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  },
+  "change_aware|W2": {
+   "roles_moved": 198,
+   "n": 200,
+   "identical_through_L+E-1": true,
+   "differ_after": true
+  }
+ },
+ "reference_1000_seeds": {
+  "greedy": {
+   "mean_G_W1": -0.003926767676767672,
+   "se_G_W1": 0.003363404072151951,
+   "mean_G_W2": -0.0018964646464646466,
+   "se_G_W2": 0.0033657016235320203,
+   "psi_registered": -0.013805555555555554,
+   "sd_registered": 0.05719414797167554,
+   "psi_complementary": -0.015835858585858578,
+   "sd_complementary": 0.05018869121949848,
+   "cov_A_part_P_part": -0.0004520712682890013,
+   "variance_ratio": 0.7700316074706719
+  },
+  "thompson": {
+   "mean_G_W1": -0.0015429292929292915,
+   "se_G_W1": 0.0019369988088049378,
+   "mean_G_W2": -0.0016136363636363633,
+   "se_G_W2": 0.002043810482697527,
+   "psi_registered": -0.01712878787878788,
+   "sd_registered": 0.025059920969798484,
+   "psi_complementary": -0.01705808080808081,
+   "sd_complementary": 0.02713423889996734,
+   "cov_A_part_P_part": -0.00019153770135812789,
+   "variance_ratio": 1.1724002291437499
+  },
+  "change_aware": {
+   "mean_G_W1": -0.0011010101010100995,
+   "se_G_W1": 0.001154133748371083,
+   "mean_G_W2": -0.0011338383838383822,
+   "se_G_W2": 0.0012274849046455811,
+   "psi_registered": -0.011916666666666664,
+   "sd_registered": 0.020091131642368157,
+   "psi_complementary": -0.011883838383838384,
+   "sd_complementary": 0.022322962043548056,
+   "cov_A_part_P_part": -0.00013897798676137623,
+   "variance_ratio": 1.234510656178196
+  }
+ },
+ "language_model": {
+  "claude-haiku-5-5": {
+   "by_seed": {
+    "1001": {
+     "registered": 0.05555555555555555,
+     "complementary": 0.005050505050505055,
+     "placebo_part": 0.05050505050505051
+    },
+    "1002": {
+     "registered": 0.037878787878787935,
+     "complementary": 0.017676767676767735,
+     "placebo_part": 0.020202020202020207
+    },
+    "1003": {
+     "registered": 0.027777777777777832,
+     "complementary": -0.007575757575757541,
+     "placebo_part": 0.03535353535353536
+    },
+    "1004": {
+     "registered": 0.0025252525252525346,
+     "complementary": 0.005050505050505055,
+     "placebo_part": -0.002525252525252524
+    }
+   },
+   "summary": {
+    "registered": {
+     "mean": 0.03093434343434346,
+     "sd": 0.022147006930846577
+    },
+    "complementary": {
+     "mean": 0.005050505050505076,
+     "sd": 0.010309300264238975
+    },
+    "placebo_part": {
+     "mean": 0.025883838383838387,
+     "sd": 0.022621809175718332
+    }
+   }
+  },
+  "gpt-6.1-terra": {
+   "by_seed": {
+    "1001": {
+     "registered": -0.01515151515151518,
+     "complementary": 0.0,
+     "placebo_part": -0.015151515151515173
+    },
+    "1002": {
+     "registered": 0.058080808080808066,
+     "complementary": 0.03535353535353533,
+     "placebo_part": 0.022727272727272724
+    },
+    "1003": {
+     "registered": 0.03030303030303033,
+     "complementary": 0.022727272727272763,
+     "placebo_part": 0.007575757575757578
+    },
+    "1004": {
+     "registered": -0.0303030303030303,
+     "complementary": -0.0025252525252525138,
+     "placebo_part": -0.027777777777777783
+    }
+   },
+   "summary": {
+    "registered": {
+     "mean": 0.010732323232323229,
+     "sd": 0.04073804496187293
+    },
+    "complementary": {
+     "mean": 0.013888888888888895,
+     "sd": 0.018268126611288467
+    },
+    "placebo_part": {
+     "mean": -0.0031565656565656634,
+     "sd": 0.022621809175718335
+    }
+   }
+  }
+ }
+}

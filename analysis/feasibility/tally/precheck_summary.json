@@ -1,0 +1,62 @@
+{
+ "n_probes": 240,
+ "n_worlds": 20,
+ "session_entry_accuracy": 0.5829861111111112,
+ "phase_entry_accuracy": 0.9690972222222222,
+ "effect": 0.38611111111111096,
+ "ci95_world_cluster": [
+  0.3041666666666668,
+  0.4743055555555555
+ ],
+ "ci95_seed_cluster": [
+  0.34444444444444444,
+  0.43333333333333324
+ ],
+ "by_regime": {
+  "S": {
+   "session": 0.7366898148148148,
+   "phase": 0.9814814814814814
+  },
+  "R": {
+   "session": 0.3524305555555555,
+   "phase": 0.9505208333333334
+  }
+ },
+ "invalid": {
+  "session": 2,
+  "phase": 0
+ },
+ "decision_proceed": true,
+ "secondary": {
+  "count_from|phase": [
+   34,
+   34
+  ],
+  "count_from|session": [
+   34,
+   34
+  ],
+  "most_recent|phase": [
+   33,
+   33
+  ],
+  "most_recent|session": [
+   33,
+   33
+  ],
+  "unchecked_vs_wrong|phase": [
+   32,
+   33
+  ],
+  "unchecked_vs_wrong|session": [
+   32,
+   33
+  ]
+ },
+ "cost": 0.2855206,
+ "ledger_after": 12.110171250000016,
+ "model": [
+  "claude-haiku-5-5"
+ ],
+ "date": "2026-12-05 13:48"
+}

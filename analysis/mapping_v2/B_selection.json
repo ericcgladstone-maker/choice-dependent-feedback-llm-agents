@@ -1,0 +1,17 @@
+{
+ "selected": {
+  "L": 8,
+  "k": 3,
+  "d_adv": 0.25,
+  "E": 12
+ },
+ "qualifying": [
+  {
+   "L": 8,
+   "k": 3,
+   "d_adv": 0.25,
+   "E": 12
+  }
+ ],
+ "flagged_no_qualifier": false
+}

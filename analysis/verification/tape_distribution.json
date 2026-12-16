@@ -1,0 +1,402 @@
+{
+ "n_seeds": 3000,
+ "seed_start": 900000,
+ "flag_threshold_abs_z": 4,
+ "flagged": [],
+ "checks": {
+  "W4.states.balance": {
+   "z": -0.183,
+   "n": 108000
+  },
+  "W4.states.lag1": {
+   "z": 0.025,
+   "n": 105000
+  },
+  "W4.signals.accuracy@0.70": {
+   "z": -1.18,
+   "n": 1224000
+  },
+  "W4.audits_shared.accuracy@0.70": {
+   "z": 0.114,
+   "n": 1224000
+  },
+  "W4.audits_specific.accuracy@0.70": {
+   "z": -0.869,
+   "n": 14688000
+  },
+  "W4.indep.signal_vs_shared_audit@0.70": {
+   "z": 1.799,
+   "n": 1224000
+  },
+  "W4.signals.accuracy@0.85": {
+   "z": -0.268,
+   "n": 48000
+  },
+  "W4.audits_shared.accuracy@0.85": {
+   "z": -1.304,
+   "n": 48000
+  },
+  "W4.audits_specific.accuracy@0.85": {
+   "z": -1.269,
+   "n": 576000
+  },
+  "W4.indep.signal_vs_shared_audit@0.85": {
+   "z": -0.266,
+   "n": 48000
+  },
+  "W4.signals.accuracy@0.95": {
+   "z": 0.533,
+   "n": 24000
+  },
+  "W4.audits_shared.accuracy@0.95": {
+   "z": 0.711,
+   "n": 24000
+  },
+  "W4.audits_specific.accuracy@0.95": {
+   "z": 1.334,
+   "n": 288000
+  },
+  "W4.indep.signal_vs_shared_audit@0.95": {
+   "z": -0.265,
+   "n": 24000
+  },
+  "W4.indep.signals_two_instruments": {
+   "z": -0.789,
+   "n": 6336000
+  },
+  "W4.indep.specific_two_choosers": {
+   "z": 1.486,
+   "n": 102184
+  },
+  "W4.indep.state_vs_audit": {
+   "z": 1.075,
+   "n": 1296000
+  },
+  "W4.roles.focal_uniform": {
+   "z": -0.222,
+   "n": 3000,
+   "chi2": 9.96,
+   "df": 11
+  },
+  "W4.roles.successor_never_focal": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W4.roles.successor_uniform": {
+   "z": -0.278,
+   "n": 3000,
+   "chi2": 8.76,
+   "df": 10
+  },
+  "W4.diag.uniform_within_phase[0,8)": {
+   "z": -0.034,
+   "n": 3000,
+   "chi2": 95.5,
+   "df": 96
+  },
+  "W4.diag.incl_prob_equals_design[0,8)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W4.diag.uniform_within_phase[8,20)": {
+   "z": 0.608,
+   "n": 3000,
+   "chi2": 154.3,
+   "df": 144
+  },
+  "W4.diag.incl_prob_equals_design[8,20)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W4.diag.uniform_within_phase[20,36)": {
+   "z": 0.28,
+   "n": 3000,
+   "chi2": 197.5,
+   "df": 192
+  },
+  "W4.diag.incl_prob_equals_design[20,36)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W4.diag.exact_m_per_phase": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W4.indep.sample_vs_state": {
+   "z": -1.066,
+   "n": 1296000
+  },
+  "W4.indep.sample_vs_signal_correct": {
+   "z": 0.0,
+   "n": 1296000
+  },
+  "W5.states.balance": {
+   "z": -0.183,
+   "n": 108000
+  },
+  "W5.states.lag1": {
+   "z": 0.025,
+   "n": 105000
+  },
+  "W5.signals.accuracy@0.70": {
+   "z": -1.18,
+   "n": 1224000
+  },
+  "W5.audits_shared.accuracy@0.70": {
+   "z": 0.114,
+   "n": 1224000
+  },
+  "W5.audits_specific.accuracy@0.70": {
+   "z": -0.869,
+   "n": 14688000
+  },
+  "W5.indep.signal_vs_shared_audit@0.70": {
+   "z": 1.799,
+   "n": 1224000
+  },
+  "W5.signals.accuracy@0.85": {
+   "z": -0.268,
+   "n": 48000
+  },
+  "W5.audits_shared.accuracy@0.85": {
+   "z": -1.304,
+   "n": 48000
+  },
+  "W5.audits_specific.accuracy@0.85": {
+   "z": -1.269,
+   "n": 576000
+  },
+  "W5.indep.signal_vs_shared_audit@0.85": {
+   "z": -0.266,
+   "n": 48000
+  },
+  "W5.signals.accuracy@0.95": {
+   "z": 0.533,
+   "n": 24000
+  },
+  "W5.audits_shared.accuracy@0.95": {
+   "z": 0.711,
+   "n": 24000
+  },
+  "W5.audits_specific.accuracy@0.95": {
+   "z": 1.334,
+   "n": 288000
+  },
+  "W5.indep.signal_vs_shared_audit@0.95": {
+   "z": -0.265,
+   "n": 24000
+  },
+  "W5.indep.signals_two_instruments": {
+   "z": -0.789,
+   "n": 6336000
+  },
+  "W5.indep.specific_two_choosers": {
+   "z": 1.486,
+   "n": 102184
+  },
+  "W5.indep.state_vs_audit": {
+   "z": 1.075,
+   "n": 1296000
+  },
+  "W5.roles.focal_uniform": {
+   "z": -0.222,
+   "n": 3000,
+   "chi2": 9.96,
+   "df": 11
+  },
+  "W5.roles.successor_never_focal": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W5.roles.successor_uniform": {
+   "z": -0.278,
+   "n": 3000,
+   "chi2": 8.76,
+   "df": 10
+  },
+  "W5.masks.row_sums_exact": {
+   "z": 0.0,
+   "n": 15552000
+  },
+  "W5.masks.inclusion": {
+   "z": 0.0,
+   "n": 14256000
+  },
+  "W5.masks.pair_inclusion": {
+   "z": 0.242,
+   "n": 108000
+  },
+  "W5.indep.mask_vs_audit": {
+   "z": -0.784,
+   "n": 108000
+  },
+  "W5.diag.uniform_within_phase[0,8)": {
+   "z": -0.034,
+   "n": 3000,
+   "chi2": 95.5,
+   "df": 96
+  },
+  "W5.diag.incl_prob_equals_design[0,8)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W5.diag.uniform_within_phase[8,20)": {
+   "z": 0.608,
+   "n": 3000,
+   "chi2": 154.3,
+   "df": 144
+  },
+  "W5.diag.incl_prob_equals_design[8,20)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W5.diag.uniform_within_phase[20,36)": {
+   "z": 0.28,
+   "n": 3000,
+   "chi2": 197.5,
+   "df": 192
+  },
+  "W5.diag.incl_prob_equals_design[20,36)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W5.diag.exact_m_per_phase": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "W5.indep.sample_vs_state": {
+   "z": -1.066,
+   "n": 1296000
+  },
+  "W5.indep.sample_vs_signal_correct": {
+   "z": 0.0,
+   "n": 1296000
+  },
+  "WI4.states.balance": {
+   "z": -0.183,
+   "n": 108000
+  },
+  "WI4.states.lag1": {
+   "z": 0.025,
+   "n": 105000
+  },
+  "WI4.signals.accuracy@0.70": {
+   "z": -1.18,
+   "n": 1224000
+  },
+  "WI4.audits_shared.accuracy@0.70": {
+   "z": 0.114,
+   "n": 1224000
+  },
+  "WI4.audits_specific.accuracy@0.70": {
+   "z": -0.869,
+   "n": 14688000
+  },
+  "WI4.indep.signal_vs_shared_audit@0.70": {
+   "z": 1.799,
+   "n": 1224000
+  },
+  "WI4.signals.accuracy@0.85": {
+   "z": -0.268,
+   "n": 48000
+  },
+  "WI4.audits_shared.accuracy@0.85": {
+   "z": -1.304,
+   "n": 48000
+  },
+  "WI4.audits_specific.accuracy@0.85": {
+   "z": -1.269,
+   "n": 576000
+  },
+  "WI4.indep.signal_vs_shared_audit@0.85": {
+   "z": -0.266,
+   "n": 48000
+  },
+  "WI4.signals.accuracy@0.95": {
+   "z": 0.533,
+   "n": 24000
+  },
+  "WI4.audits_shared.accuracy@0.95": {
+   "z": 0.711,
+   "n": 24000
+  },
+  "WI4.audits_specific.accuracy@0.95": {
+   "z": 1.334,
+   "n": 288000
+  },
+  "WI4.indep.signal_vs_shared_audit@0.95": {
+   "z": -0.265,
+   "n": 24000
+  },
+  "WI4.indep.signals_two_instruments": {
+   "z": -0.789,
+   "n": 6336000
+  },
+  "WI4.indep.specific_two_choosers": {
+   "z": 1.486,
+   "n": 102184
+  },
+  "WI4.indep.state_vs_audit": {
+   "z": 1.075,
+   "n": 1296000
+  },
+  "WI4.roles.focal_uniform": {
+   "z": -0.222,
+   "n": 3000,
+   "chi2": 9.96,
+   "df": 11
+  },
+  "WI4.roles.successor_never_focal": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "WI4.roles.successor_uniform": {
+   "z": -0.278,
+   "n": 3000,
+   "chi2": 8.76,
+   "df": 10
+  },
+  "WI4.diag.uniform_within_phase[0,8)": {
+   "z": -0.034,
+   "n": 3000,
+   "chi2": 95.5,
+   "df": 96
+  },
+  "WI4.diag.incl_prob_equals_design[0,8)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "WI4.diag.uniform_within_phase[8,20)": {
+   "z": 0.608,
+   "n": 3000,
+   "chi2": 154.3,
+   "df": 144
+  },
+  "WI4.diag.incl_prob_equals_design[8,20)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "WI4.diag.uniform_within_phase[20,36)": {
+   "z": 0.28,
+   "n": 3000,
+   "chi2": 197.5,
+   "df": 192
+  },
+  "WI4.diag.incl_prob_equals_design[20,36)": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "WI4.diag.exact_m_per_phase": {
+   "z": 0.0,
+   "n": 3000
+  },
+  "WI4.indep.sample_vs_state": {
+   "z": -1.066,
+   "n": 1296000
+  },
+  "WI4.indep.sample_vs_signal_correct": {
+   "z": 0.0,
+   "n": 1296000
+  }
+ }
+}

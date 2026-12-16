@@ -1,0 +1,389 @@
+{
+ "status": "post-evaluation diagnostic (decision log 10.54). Does not satisfy the original G1 timing requirement and does not revise any registered interval or classification.",
+ "calibration_sha256": "26b36301dbdfa043cfb0568fad9ab66aea2e0ad4c97134921c000ed538008700",
+ "script_sha256": "a41e342c26ce0f63398a773b8d8dedf1fb976684e4df13469f80f9cfbe902d8c",
+ "psi_true": 0.01,
+ "reps": 2000,
+ "master_seed": 20261208,
+ "looks": [
+  20,
+  53,
+  100,
+  157
+ ],
+ "targets": {
+  "marginal": 0.9875,
+  "joint": 0.95,
+  "material_joint": 0.93,
+  "material_marginal": 0.975
+ },
+ "fixtures": {
+  "K1_zero": {
+   "expected_psi_SR": "0",
+   "expected_psi_A": "1/500",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 6.591949208711867e-18,
+   "abs_error_psi_A": 1.734723475976807e-18,
+   "pass": true
+  },
+  "K2_positive": {
+   "expected_psi_SR": "1/20",
+   "expected_psi_A": "13/250",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 0.0,
+   "abs_error_psi_A": 6.938893903907228e-18,
+   "pass": true
+  },
+  "K3_negative": {
+   "expected_psi_SR": "-1/25",
+   "expected_psi_A": "-19/500",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 6.938893903907228e-18,
+   "abs_error_psi_A": 1.3877787807814457e-17,
+   "pass": true
+  },
+  "K4_history_no_interaction": {
+   "expected_psi_SR": "0",
+   "expected_psi_A": "-1/5",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 1.6653345369377347e-17,
+   "abs_error_psi_A": 2.7755575615628914e-17,
+   "pass": true
+  },
+  "K5_spread_interaction": {
+   "expected_psi_SR": "1/20",
+   "expected_psi_A": "4/125",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 6.938893903907228e-18,
+   "abs_error_psi_A": 0.0,
+   "pass": true
+  },
+  "K6_duplicate_branches": {
+   "expected_psi_SR": "0",
+   "expected_psi_A": "1/500",
+   "n_seeds": 5,
+   "abs_error_psi_SR": 4.5102810375396986e-18,
+   "abs_error_psi_A": 9.540979117872439e-18,
+   "pass": true
+  },
+  "K7_incomplete_seed_excluded": {
+   "expected_psi_SR": "1/20",
+   "expected_psi_A": "11/200",
+   "n_seeds": 4,
+   "abs_error_psi_SR": 0.0,
+   "abs_error_psi_A": 6.938893903907228e-18,
+   "pass": true
+  },
+  "K8_constant_psi_degenerate_intervals": {
+   "expected_psi_SR": "3/100",
+   "max_abs_error": 2.7755575615628914e-17,
+   "pass": true
+  }
+ },
+ "scenarios": {
+  "S1_gaussian": {
+   "reps": 2000,
+   "look_adjusted_marginal": {
+    "20": {
+     "coverage": 0.979,
+     "mc_se": 0.00320616593457045
+    },
+    "53": {
+     "coverage": 0.9805,
+     "mc_se": 0.003091904752737377
+    },
+    "100": {
+     "coverage": 0.9855,
+     "mc_se": 0.00267298989897081
+    },
+    "157": {
+     "coverage": 0.988,
+     "mc_se": 0.0024347484469653133
+    }
+   },
+   "look_adjusted_joint": {
+    "coverage": 0.9505,
+    "mc_se": 0.004850244839180801
+   },
+   "boot95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9235,
+     "mc_se": 0.005943389184631948
+    },
+    "53": {
+     "coverage": 0.9455,
+     "mc_se": 0.005075911248239078
+    },
+    "100": {
+     "coverage": 0.944,
+     "mc_se": 0.005141206084179083
+    },
+    "157": {
+     "coverage": 0.9445,
+     "mc_se": 0.005119558086397692
+    }
+   },
+   "t95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9525,
+     "mc_se": 0.00475624589355933
+    },
+    "53": {
+     "coverage": 0.952,
+     "mc_se": 0.004779958158812692
+    },
+    "100": {
+     "coverage": 0.9475,
+     "mc_se": 0.004987171041783106
+    },
+    "157": {
+     "coverage": 0.948,
+     "mc_se": 0.0049646752159632785
+    }
+   },
+   "mean_look_adjusted_half_width": {
+    "20": 0.02185466439625371,
+    "53": 0.01384189140911307,
+    "100": 0.010161154844030417,
+    "157": 0.008130215239459029
+   },
+   "interpretation": {
+    "joint": "meets joint target",
+    "marginal": {
+     "20": "near threshold, unresolved at this Monte Carlo precision",
+     "53": "near threshold, unresolved at this Monte Carlo precision",
+     "100": "below target, not material",
+     "157": "meets marginal target"
+    }
+   }
+  },
+  "S2_empirical_blocks": {
+   "reps": 2000,
+   "look_adjusted_marginal": {
+    "20": {
+     "coverage": 0.9785,
+     "mc_se": 0.003243281517229114
+    },
+    "53": {
+     "coverage": 0.982,
+     "mc_se": 0.002972877394041
+    },
+    "100": {
+     "coverage": 0.9825,
+     "mc_se": 0.002932042803234629
+    },
+    "157": {
+     "coverage": 0.9885,
+     "mc_se": 0.0023840878758971907
+    }
+   },
+   "look_adjusted_joint": {
+    "coverage": 0.9435,
+    "mc_se": 0.005162739098579358
+   },
+   "boot95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9275,
+     "mc_se": 0.005798437289477226
+    },
+    "53": {
+     "coverage": 0.9385,
+     "mc_se": 0.005372045699731156
+    },
+    "100": {
+     "coverage": 0.937,
+     "mc_se": 0.00543281694887652
+    },
+    "157": {
+     "coverage": 0.9505,
+     "mc_se": 0.004850244839180801
+    }
+   },
+   "t95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9585,
+     "mc_se": 0.004459694496263168
+    },
+    "53": {
+     "coverage": 0.951,
+     "mc_se": 0.004826955562256609
+    },
+    "100": {
+     "coverage": 0.9435,
+     "mc_se": 0.005162739098579358
+    },
+    "157": {
+     "coverage": 0.9515,
+     "mc_se": 0.004803527349771207
+    }
+   },
+   "mean_look_adjusted_half_width": {
+    "20": 0.0218677446338384,
+    "53": 0.013792933983109407,
+    "100": 0.010109239859532835,
+    "157": 0.008110540315576148
+   },
+   "interpretation": {
+    "joint": "below target, not material",
+    "marginal": {
+     "20": "near threshold, unresolved at this Monte Carlo precision",
+     "53": "below target, not material",
+     "100": "below target, not material",
+     "157": "meets marginal target"
+    }
+   }
+  },
+  "S3_multivariate_t3": {
+   "reps": 2000,
+   "look_adjusted_marginal": {
+    "20": {
+     "coverage": 0.9685,
+     "mc_se": 0.0039056209493497944
+    },
+    "53": {
+     "coverage": 0.982,
+     "mc_se": 0.002972877394041
+    },
+    "100": {
+     "coverage": 0.973,
+     "mc_se": 0.0036242930345103184
+    },
+    "157": {
+     "coverage": 0.9855,
+     "mc_se": 0.00267298989897081
+    }
+   },
+   "look_adjusted_joint": {
+    "coverage": 0.9315,
+    "mc_se": 0.0056483515294287415
+   },
+   "boot95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.917,
+     "mc_se": 0.006168914004912047
+    },
+    "53": {
+     "coverage": 0.9405,
+     "mc_se": 0.005289600646551685
+    },
+    "100": {
+     "coverage": 0.936,
+     "mc_se": 0.00547284204047586
+    },
+    "157": {
+     "coverage": 0.946,
+     "mc_se": 0.005053909377897473
+    }
+   },
+   "t95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9525,
+     "mc_se": 0.00475624589355933
+    },
+    "53": {
+     "coverage": 0.9595,
+     "mc_se": 0.004407933189148855
+    },
+    "100": {
+     "coverage": 0.948,
+     "mc_se": 0.0049646752159632785
+    },
+    "157": {
+     "coverage": 0.9545,
+     "mc_se": 0.004659922209651143
+    }
+   },
+   "mean_look_adjusted_half_width": {
+    "20": 0.020302091766770086,
+    "53": 0.013258815374300913,
+    "100": 0.009863030341719675,
+    "157": 0.007916419362974375
+   },
+   "interpretation": {
+    "joint": "near threshold, unresolved at this Monte Carlo precision",
+    "marginal": {
+     "20": "near threshold, unresolved at this Monte Carlo precision",
+     "53": "below target, not material",
+     "100": "near threshold, unresolved at this Monte Carlo precision",
+     "157": "below target, not material"
+    }
+   }
+  },
+  "S4_skewed_heterogeneous_interaction": {
+   "reps": 2000,
+   "look_adjusted_marginal": {
+    "20": {
+     "coverage": 0.9725,
+     "mc_se": 0.003656757443418962
+    },
+    "53": {
+     "coverage": 0.985,
+     "mc_se": 0.002717995584985378
+    },
+    "100": {
+     "coverage": 0.9845,
+     "mc_se": 0.0027622228367747558
+    },
+    "157": {
+     "coverage": 0.9885,
+     "mc_se": 0.0023840878758971907
+    }
+   },
+   "look_adjusted_joint": {
+    "coverage": 0.9405,
+    "mc_se": 0.005289600646551685
+   },
+   "boot95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9185,
+     "mc_se": 0.006117914268768402
+    },
+    "53": {
+     "coverage": 0.9405,
+     "mc_se": 0.005289600646551685
+    },
+    "100": {
+     "coverage": 0.9465,
+     "mc_se": 0.005031786462082825
+    },
+    "157": {
+     "coverage": 0.9505,
+     "mc_se": 0.004850244839180801
+    }
+   },
+   "t95_marginal_descriptive": {
+    "20": {
+     "coverage": 0.9445,
+     "mc_se": 0.005119558086397692
+    },
+    "53": {
+     "coverage": 0.949,
+     "mc_se": 0.004919298730510276
+    },
+    "100": {
+     "coverage": 0.95,
+     "mc_se": 0.004873397172404485
+    },
+    "157": {
+     "coverage": 0.952,
+     "mc_se": 0.004779958158812692
+    }
+   },
+   "mean_look_adjusted_half_width": {
+    "20": 0.024470882356504263,
+    "53": 0.015506227562970798,
+    "100": 0.0113506992778939,
+    "157": 0.009099869989078415
+   },
+   "interpretation": {
+    "joint": "near threshold, unresolved at this Monte Carlo precision",
+    "marginal": {
+     "20": "near threshold, unresolved at this Monte Carlo precision",
+     "53": "below target, not material",
+     "100": "below target, not material",
+     "157": "meets marginal target"
+    }
+   }
+  }
+ }
+}

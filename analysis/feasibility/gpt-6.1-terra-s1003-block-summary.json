@@ -1,0 +1,30 @@
+{
+ "model": "gpt-6.1-terra",
+ "seed": 1003,
+ "cells": [
+  "W1",
+  "W2",
+  "W4",
+  "W5"
+ ],
+ "duplicate": "W4",
+ "worlds": {
+  "W4": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/gpt-6.1-terra/block-s1003/W4-s1003-llm-a397b0aeba",
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/gpt-6.1-terra/block-s1003/W4-s1003-llm-5496e46e6a-r1"
+  ],
+  "W5": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/gpt-6.1-terra/block-s1003/W5-s1003-llm-2d0a0559ed"
+  ],
+  "W1": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/gpt-6.1-terra/block-s1003/W1-s1003-llm-32c62cd4e3"
+  ],
+  "W2": [
+   "/Users/ericgladstone/NonDrive_Scratch/M2M_Network_Platform/runs/feasibility/gpt-6.1-terra/block-s1003/W2-s1003-llm-cc7f352edc"
+  ]
+ },
+ "spent": 2.1106,
+ "ledger_committed_after": 9.7087,
+ "minutes": 13.8,
+ "date": "2026-12-05 12:23"
+}

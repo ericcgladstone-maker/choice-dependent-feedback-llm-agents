@@ -1,0 +1,389 @@
+{
+ "worlds": {
+  "missing_worlds": [],
+  "extra_worlds": [],
+  "worlds": {
+   "W1-s51-change_aware-h20": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W1-s51-greedy": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 2,
+     "mismatch": [
+      [
+       12,
+       11,
+       [
+        0,
+        0.49999999999999933
+       ],
+       [
+        1,
+        0.5
+       ]
+      ],
+      [
+       13,
+       10,
+       [
+        0,
+        0.49999999999999956
+       ],
+       [
+        1,
+        0.5
+       ]
+      ]
+     ]
+    }
+   },
+   "W1-s51-thompson": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W2-s51-change_aware-h20": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W2-s51-greedy": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W2-s51-thompson": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W4-s51-change_aware-h20": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W4-s51-greedy": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W4-s51-thompson": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W5-s51-change_aware-h20": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W5-s51-greedy": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "W5-s51-thompson": {
+    "choices": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "mismatch": [],
+     "n_mismatch": 0
+    },
+    "probes": {
+     "n_production": 576,
+     "n_submitted": 576,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "judgments": {
+     "n_production": 432,
+     "n_submitted": 432,
+     "missing": 0,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   }
+  }
+ },
+ "shadow": {
+  "missing": [],
+  "histories": {
+   "haiku-W4-s1002": {
+    "greedy.mean": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "greedy.low": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "greedy.high": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.mean": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.low": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.high": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   },
+   "haiku-W5-s1002": {
+    "greedy.mean": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "greedy.low": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "greedy.high": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.mean": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.low": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    },
+    "change_aware.high": {
+     "n": 144,
+     "n_mismatch": 0,
+     "mismatch": []
+    }
+   }
+  }
+ },
+ "tolerance": 1e-09,
+ "totals": {
+  "choices": 0,
+  "probes": 0,
+  "judgments": 2,
+  "missing": 0,
+  "missing_worlds": 0,
+  "shadow_mismatch": 0,
+  "missing_shadow": 0
+ },
+ "passed": false
+}

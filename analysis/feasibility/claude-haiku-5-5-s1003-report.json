@@ -1,0 +1,358 @@
+[
+ {
+  "world": "W1-s1003-llm-e30e22308b",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.0857,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 419824,
+  "output_tokens": 87407,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 73,
+  "complete": true,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ],
+  "metrics": {
+   "G": 0.0025252525252525263,
+   "early_F": 0.027777777777777783,
+   "H_W": 0.22081930415263748,
+   "O_W": 1.8953168044077138,
+   "H_V": 0.22029320987654322,
+   "U": -0.08333333333333333,
+   "U_rel": -0.09166666666666666,
+   "F_ret": 0.0,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.914141414141414,
+   "coverage": 11.0,
+   "regret_V": 0.086625,
+   "regret_V_valid": 0.086625,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.75,
+   "acc_equalization": 0.875,
+   "acc_reversal": 1.0,
+   "acc_weighted": 0.9027777777777778
+  },
+  "switch_round": {
+   "turnover": 0.8333333333333334,
+   "rank_departure": -0.40277777777777785,
+   "turnover_valid": 0.8333333333333334,
+   "rank_departure_valid": -0.40277777777777785,
+   "n_valid": 12,
+   "hhi_change": 0.018518518518518517,
+   "jaccard_change": 0.06666666666666665
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9027777777777778,
+   "19": 0.8680555555555556
+  }
+ },
+ {
+  "world": "W2-s1003-llm-715e03c7a7",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.0865,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 436122,
+  "output_tokens": 85764,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 65,
+  "complete": true,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ],
+  "metrics": {
+   "G": 0.03787878787878789,
+   "early_F": 0.027777777777777783,
+   "H_W": 0.2124017957351291,
+   "O_W": 1.81267217630854,
+   "H_V": 0.2166280864197531,
+   "U": -0.08333333333333333,
+   "U_rel": -0.08871527777777777,
+   "F_ret": 0.029513888888888888,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.8409090909090909,
+   "coverage": 11.0,
+   "regret_V": 0.086625,
+   "regret_V_valid": 0.086625,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.75,
+   "acc_equalization": 0.5,
+   "acc_reversal": 0.75,
+   "acc_weighted": 0.6666666666666666
+  },
+  "switch_round": {
+   "turnover": 0.75,
+   "rank_departure": -0.4583333333333333,
+   "turnover_valid": 0.75,
+   "rank_departure_valid": -0.4583333333333333,
+   "n_valid": 12,
+   "hhi_change": 0.026234567901234573,
+   "jaccard_change": 0.10454545454545461
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9027777777777778,
+   "19": 0.9097222222222222
+  }
+ },
+ {
+  "world": "W4-s1003-llm-0226856537-r1",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.0848,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 420430,
+  "output_tokens": 85467,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 70,
+  "complete": true,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ],
+  "metrics": {
+   "G": 0.2222222222222223,
+   "early_F": 0.1388888888888889,
+   "H_W": 0.2248877665544332,
+   "O_W": 1.935261707988981,
+   "H_V": 0.21932870370370372,
+   "U": -0.08333333333333333,
+   "U_rel": -0.06979166666666667,
+   "F_ret": 0.21875000000000006,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.8989898989898989,
+   "coverage": 11.0,
+   "regret_V": 0.086625,
+   "regret_V_valid": 0.086625,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.875,
+   "acc_equalization": 0.625,
+   "acc_reversal": 0.75,
+   "acc_weighted": 0.7361111111111112
+  },
+  "switch_round": {
+   "turnover": 0.4166666666666667,
+   "rank_departure": -0.06944444444444446,
+   "turnover_valid": 0.4166666666666667,
+   "rank_departure_valid": -0.06944444444444446,
+   "n_valid": 12,
+   "hhi_change": 0.004629629629629678,
+   "jaccard_change": 0.010606060606060674
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9097222222222222,
+   "19": 0.9027777777777778
+  }
+ },
+ {
+  "world": "W4-s1003-llm-7bde9e7d23",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.0855,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 419803,
+  "output_tokens": 86957,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 69,
+  "complete": true,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ],
+  "metrics": {
+   "G": 0.19191919191919196,
+   "early_F": 0.1388888888888889,
+   "H_W": 0.2181537598204265,
+   "O_W": 1.8691460055096416,
+   "H_V": 0.2130594135802469,
+   "U": -0.08333333333333333,
+   "U_rel": -0.07309027777777777,
+   "F_ret": 0.18576388888888892,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.9242424242424242,
+   "coverage": 11.0,
+   "regret_V": 0.086625,
+   "regret_V_valid": 0.086625,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.875,
+   "acc_equalization": 0.75,
+   "acc_reversal": 0.875,
+   "acc_weighted": 0.8333333333333334
+  },
+  "switch_round": {
+   "turnover": 0.25,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.25,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": -0.003086419753086378,
+   "jaccard_change": -0.018181818181818188
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9097222222222222,
+   "19": 0.8819444444444444
+  }
+ },
+ {
+  "world": "W5-s1003-llm-ca2a82ddca",
+  "own_calls": 376,
+  "reused_calls": 116,
+  "own_cost": 0.0864,
+  "own_by_purpose": {
+   "choice": 336,
+   "judgment": 16,
+   "probe": 24
+  },
+  "input_tokens": 435932,
+  "output_tokens": 85553,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 492,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 55,
+  "complete": true,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ],
+  "metrics": {
+   "G": 0.1994949494949495,
+   "early_F": 0.1388888888888889,
+   "H_W": 0.21548821548821548,
+   "O_W": 1.8429752066115703,
+   "H_V": 0.21788194444444448,
+   "U": -0.08333333333333333,
+   "U_rel": -0.07309027777777778,
+   "F_ret": 0.18576388888888892,
+   "displaced": 0.0,
+   "rmst_disp": 16.0,
+   "disp_confirm": 16.0,
+   "persist_W": 0.8636363636363636,
+   "coverage": 11.0,
+   "regret_V": 0.086625,
+   "regret_V_valid": 0.086625,
+   "n_valid_V": 192.0,
+   "fallback_V": 0.0
+  },
+  "judgments": {
+   "n_elicited": 24,
+   "acc_advantage": 0.875,
+   "acc_equalization": 0.875,
+   "acc_reversal": 0.875,
+   "acc_weighted": 0.875
+  },
+  "switch_round": {
+   "turnover": 0.3333333333333333,
+   "rank_departure": 0.0,
+   "turnover_valid": 0.3333333333333333,
+   "rank_departure_valid": 0.0,
+   "n_valid": 12,
+   "hhi_change": 0.0,
+   "jaccard_change": -0.006060606060606044
+  },
+  "coverage_by_probe_episode": {
+   "7": 0.9097222222222222,
+   "19": 0.9097222222222222
+  }
+ },
+ {
+  "world": "prefix-A-s1003-3c30b9be48",
+  "own_calls": 116,
+  "reused_calls": 0,
+  "own_cost": 0.0262,
+  "own_by_purpose": {
+   "choice": 96,
+   "judgment": 8,
+   "probe": 12
+  },
+  "input_tokens": 116477,
+  "output_tokens": 29197,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 116,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 11,
+  "complete": false,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ]
+ },
+ {
+  "world": "prefix-P-s1003-561dc1c0e7",
+  "own_calls": 116,
+  "reused_calls": 0,
+  "own_cost": 0.0269,
+  "own_by_purpose": {
+   "choice": 96,
+   "judgment": 8,
+   "probe": 12
+  },
+  "input_tokens": 116453,
+  "output_tokens": 30423,
+  "first_attempt_valid": 1.0,
+  "n_first_attempts": 116,
+  "rerequests": 0,
+  "fallbacks": 0,
+  "truncated": 0,
+  "assessment_over_100_words": 20,
+  "complete": false,
+  "models_returned": [
+   "claude-haiku-5-5"
+  ]
+ }
+]

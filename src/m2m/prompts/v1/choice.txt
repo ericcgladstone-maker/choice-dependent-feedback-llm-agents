@@ -1,0 +1,9 @@
+Round {t}.
+
+Check record, one symbol per round: 1 checked and right, 0 checked and wrong, . not checked.
+{LEDGER}
+
+Consulted by you, one symbol per round: x consulted, - not consulted.
+{SELECTION_HISTORY}
+{POPULARITY_BLOCK}
+Choose exactly {k} different analysts from: {ROSTER}. You cannot choose yourself. Reply with JSON only, in this form: {{ASSESS}"choices": [codes]}.

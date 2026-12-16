@@ -1,0 +1,6 @@
+After round {t}, the session is over.
+
+Check record, one symbol per round: 1 checked and right, 0 checked and wrong, . not checked.
+{LEDGER}
+
+Do you believe the reliability of any instrument, including your own, changed during the session? Reply with JSON only: {{ASSESS}"changed": true or false, "which": [codes or "You"], "when": "free text, at most 20 words"}.
