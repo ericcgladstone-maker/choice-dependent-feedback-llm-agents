@@ -6,7 +6,7 @@ authors:
     given-names: Eric
     orcid: "https://orcid.org/0000-0003-4393-050X"
     affiliation: "Independent Researcher, Traverse City, MI, USA"
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-16
 license: MIT
 repository-code: "https://github.com/ericcgladstone-maker/choice-dependent-feedback-llm-agents"

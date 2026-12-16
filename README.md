@@ -2,7 +2,7 @@
 
 Code and data for the study of that title by Eric Gladstone (ORCID 0000-0003-4393-050X).
 
-The study placed twelve language-model agents, described to the models as analysts, in a repeated task in which each analyst chose three of the other eleven to consult in every round. In the advantage history, one analyst's instrument was more reliable than the others for eight rounds and then equal to them, without disclosure. In the placebo history, every instrument was equally reliable throughout. From round 9, accuracy checks were released either for the peers an analyst had consulted or for three peers drawn at random, at equal volume. This repository holds the experimental platform, the event logs of all language-model evaluation worlds, the reference-learner and analysis code, and the analysis outputs.
+The study placed twelve language-model agents, described to the models as analysts, in a repeated task in which each analyst chose three of the other eleven to consult in every round. In the advantage history, one analyst's instrument was more reliable than the others for eight rounds and then equal to them, without disclosure. In the placebo history, no instrument had an initial advantage. From round 21, a different instrument became more reliable in both histories. From round 9, accuracy checks were released either for the peers an analyst had consulted or for three peers drawn at random, at equal volume. This repository holds the experimental platform, the event logs of all language-model evaluation worlds, the reference-learner and analysis code, and the analysis outputs.
 
 ## Contents
 
