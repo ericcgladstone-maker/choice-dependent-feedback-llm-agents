@@ -1,0 +1,48 @@
+{
+ "checks": {
+  "1_prompt_hash": 2420,
+  "2_auditor_session_and_phase": 2420,
+  "3_shadow_information": 2420,
+  "4_only_tallies_changed": 2420,
+  "5_material": 2420
+ },
+ "n_views": 2420,
+ "auditor_md5": "9706288ba35e0b5eb79bbcb4e2b5a3c7",
+ "script_sha256": "d79b3cd4b4beb19c0ae34522e7372bb741702a22c9bf8ff24c6c849230f42222",
+ "views_sha256": "c3fa3a6bb0c5fededb645935ca9dcaa457ac6dc5ca9332a824e6e79466c5482b",
+ "seeds": [
+  5000001,
+  5000002,
+  5000003,
+  5000004,
+  5000005,
+  5000006,
+  5000007,
+  5000008,
+  5000009,
+  5000010
+ ],
+ "production_material": true,
+ "worlds": [
+  "W4-s5000001-llm-2a4f5945f5",
+  "W4-s5000002-llm-adc2a76d0c",
+  "W4-s5000003-llm-76856c7a74",
+  "W4-s5000004-llm-7a4434932c",
+  "W4-s5000005-llm-f6bae63afe",
+  "W4-s5000006-llm-f874565a82",
+  "W4-s5000007-llm-afab25645c",
+  "W4-s5000008-llm-3997429d44",
+  "W4-s5000009-llm-1c73aa5b27",
+  "W4-s5000010-llm-ecdeffbdfa",
+  "W5-s5000001-llm-202e174213",
+  "W5-s5000002-llm-3c2cda0ddc",
+  "W5-s5000003-llm-7e628c0f1f",
+  "W5-s5000004-llm-f44fd3b6ac",
+  "W5-s5000005-llm-7bc761173a",
+  "W5-s5000006-llm-b5cf659bc8",
+  "W5-s5000007-llm-b094bef1f0",
+  "W5-s5000008-llm-19e1fd1e85",
+  "W5-s5000009-llm-5fde18000c",
+  "W5-s5000010-llm-c58f0a887b"
+ ]
+}

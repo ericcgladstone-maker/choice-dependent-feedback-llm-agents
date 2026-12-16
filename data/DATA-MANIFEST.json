@@ -1,5 +1,5 @@
 {
- "description": "Files under data/. Files ending in .gz are gzip-compressed. Decompressed, each equals source_sha256, the value recorded in analysis/evaluation/final_data_manifest.json.",
+ "description": "SHA-256 of each deposited data file, computed over its uncompressed content. The event-log values can be compared with analysis/evaluation/final_data_manifest.json.",
  "files": {
   "event_logs/claude-haiku-5-5/seed-5000001/W1-s5000001-llm-0ab3fdfc54/events.jsonl.gz": {
    "source_sha256": "77c14616218897ccf254de953dd40f1a7b2966caced440ce45fc1c7f3e814942"
@@ -7884,6 +7884,15 @@
   },
   "one_step_replay/spend_ledger_replay_anthropic.jsonl.gz": {
    "source_sha256": "cae030fc50f3f31c325f5e5a5d372d7828e36114af5f008fcb509aa0f748812b"
+  },
+  "one_step_replay/views.json": {
+   "sha256": "c3fa3a6bb0c5fededb645935ca9dcaa457ac6dc5ca9332a824e6e79466c5482b"
+  },
+  "one_step_replay/results.json": {
+   "sha256": "9550de35eaddded1304b7b2b63dac59fd14f09518cdf5e5ae9949fb0241c7a9e"
+  },
+  "one_step_replay/prepare_manifest.json": {
+   "sha256": "79bb0302d9bc0db76f192ec8aa34f94256e2b495ecf05974b7420c03cd7a37c6"
   }
  }
 }
