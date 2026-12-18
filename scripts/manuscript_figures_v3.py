@@ -55,7 +55,7 @@ def figure1(out: Path):
     ax.text((X(10) + X(21)) / 2, 35.6, "Reliance on F measured, rounds 10 to 20", ha="center", va="center",
             fontsize=8.5, color=INK2)
     ax.text(x0 - 2, 46, "A", fontsize=12, fontweight="bold", ha="right", va="center", color=INK)
-    ax.text(X(37), 35.6, "Placebo history: F is 0.70 throughout, only a label",
+    ax.text(X(37), 35.6, "No-advantage history: F is 0.70 throughout",
             ha="right", va="center", fontsize=8, color=INK2, style="italic")
 
     # B: feedback rules
@@ -125,7 +125,7 @@ def figure2(out: Path, csv_path: Path):
     leg.axis("off")
     h = [Line2D([0], [0], color=BLUE, lw=1.6), Line2D([0], [0], color=ORANGE, lw=1.6),
          Line2D([0], [0], color=BLUE, lw=1.3, ls=":"), Line2D([0], [0], color=ORANGE, lw=1.3, ls=":")]
-    leg.legend(h, ["Advantage, selective", "Advantage, random", "Placebo, selective", "Placebo, random"],
+    leg.legend(h, ["Advantage, selective", "Advantage, random", "No advantage, selective", "No advantage, random"],
                loc="center", frameon=False, handlelength=2.4)
     fig.tight_layout(h_pad=1.2, w_pad=0.6)
     v2._save(fig, out, "figure2")
