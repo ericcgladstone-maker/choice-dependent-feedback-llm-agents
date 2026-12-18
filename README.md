@@ -48,6 +48,16 @@ PYTHONPATH=src python3 scripts/one_step_replay.py analyze data/one_step_replay
 
 Its output should match `analysis/evaluation/replay_analysis.json`. The script's `prepare` and `run` modes rebuild the prompts and call the model again.
 
+The post hoc analyses, specified after the main results, run from the deposited logs without model calls. Each states its questions, criteria and regression checks in its header:
+
+```
+PYTHONPATH=src python3 scripts/posthoc_reader_review.py analysis/posthoc_reader_review
+python3 scripts/replay_t_sensitivity.py
+PYTHONPATH=src python3 scripts/posthoc_learner_displacement.py analysis/posthoc_learner_displacement/learner_displacement.json
+```
+
+The last computes how often the successor displaced F in the reference learners, using the criterion applied to the language models. It refuses to write results unless its regression checks pass. `tests/test_learner_displacement.py` checks that the fast learner simulator and the event-log path give the same displacement indicator.
+
 Some stored outputs record the absolute paths of the machine on which they were produced. The paths do not affect any result.
 
 ## Licenses
