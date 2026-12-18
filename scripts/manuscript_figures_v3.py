@@ -133,8 +133,8 @@ def figure2(out: Path, csv_path: Path):
 
 # Fixed-history replay, Section S3.5: change in the probability of choosing F when a recorded cumulative-display
 # history is shown again in the segmented display (Haiku, seeds 1 to 10).
-REPLAY = [("Histories from selective feedback", -0.050, -0.094, -0.012),
-          ("Histories from random feedback", -0.170, -0.249, -0.083)]
+REPLAY = [("Records from selective feedback", -0.050, -0.094, -0.012),
+          ("Records from random feedback", -0.170, -0.249, -0.083)]
 
 
 def figure3(out: Path):
@@ -169,8 +169,8 @@ def figure3(out: Path):
     ax.axvline(0, color=INK2, linewidth=0.6)
     ax.set_xlim(-0.3, 0.05)
     ax.grid(axis="x", color=GRID, linewidth=0.5)
-    ax.set_xlabel("Change in probability of choosing F when the same history is shown segmented")
-    ax.set_title("Haiku, recorded histories shown again (seeds 1 to 10)", color=INK)
+    ax.set_xlabel("Change in probability of choosing F when the same record is shown segmented")
+    ax.set_title("Haiku, the same records shown again (seeds 1 to 10)", color=INK)
     ax.text(-0.075, 1.12, "C", transform=ax.transAxes, fontsize=12, fontweight="bold", va="bottom", ha="right")
     v2._save(fig, out, "figure3")
 
