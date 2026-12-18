@@ -1,0 +1,55 @@
+{
+ "source": "analysis/evaluation/replay_analysis.json",
+ "status": "post hoc sensitivity, added after the main results",
+ "outcome": "change in the probability of choosing F, segmented minus cumulative rendering",
+ "W4_selective_records": {
+  "n_seeds": 10,
+  "estimate": -0.049586776859504134,
+  "t95": [
+   -0.10112675143416694,
+   0.001953197715158679
+  ]
+ },
+ "W5_random_records": {
+  "n_seeds": 10,
+  "estimate": -0.17024793388429754,
+  "t95": [
+   -0.27116523262730935,
+   -0.06933063514128573
+  ]
+ },
+ "W5_minus_W4": {
+  "n_seeds": 10,
+  "estimate": -0.12066115702479338,
+  "t95": [
+   -0.1974013765093649,
+   -0.04392093754022185
+  ]
+ },
+ "bootstrap_unchanged": {
+  "W4": {
+   "n_seeds": 10,
+   "estimate": -0.049586776859504134,
+   "boot95": [
+    -0.09423553719008264,
+    -0.011570247933884299
+   ]
+  },
+  "W5": {
+   "n_seeds": 10,
+   "estimate": -0.17024793388429754,
+   "boot95": [
+    -0.24876033057851238,
+    -0.0834710743801653
+   ]
+  },
+  "W5_minus_W4": {
+   "n_seeds": 10,
+   "estimate": -0.12066115702479338,
+   "boot95": [
+    -0.17933884297520664,
+    -0.05371900826446281
+   ]
+  }
+ }
+}
