@@ -2,7 +2,7 @@
 
 Code and data for the study of that title by Eric Gladstone (ORCID 0000-0003-4393-050X).
 
-The study placed twelve language-model agents, described to the models as analysts, in a repeated task in which each analyst chose three of the other eleven to consult in every round. In the advantage history, one analyst's instrument was more reliable than the others for eight rounds and then equal to them, without disclosure. In the placebo history, no instrument had an initial advantage. From round 21, a different instrument became more reliable in both histories. From round 9, accuracy checks were released either for the peers an analyst had consulted or for three peers drawn at random, at equal volume. This repository holds the experimental platform, the event logs of all language-model evaluation worlds, the reference-learner and analysis code, and the analysis outputs.
+The study placed twelve language-model agents, described to the models as analysts, in a repeated task in which each analyst chose three of the other eleven to consult in every round. In the advantage history, one analyst's instrument was more reliable than the others for eight rounds and then equal to them, without disclosure. In the no-advantage history, no instrument had an initial advantage. From round 21, a different instrument became more reliable in both histories. From round 9, accuracy checks were released either for the peers an analyst had consulted or for three peers drawn at random, at equal volume. This repository holds the experimental platform, the event logs of all language-model evaluation worlds, the reference-learner and analysis code, and the analysis outputs.
 
 ## Contents
 
@@ -53,6 +53,7 @@ The post hoc analyses, specified after the main results, run from the deposited 
 ```
 PYTHONPATH=src python3 scripts/posthoc_reader_review.py analysis/posthoc_reader_review
 python3 scripts/replay_t_sensitivity.py
+PYTHONPATH=src python3 scripts/prespecified_unreported.py analysis/prespecified_unreported
 PYTHONPATH=src python3 scripts/posthoc_learner_displacement.py analysis/posthoc_learner_displacement/learner_displacement.json
 ```
 
